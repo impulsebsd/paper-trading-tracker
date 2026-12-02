@@ -84,7 +84,7 @@ function viewCrypto(d){
 
 /* ---------- Stonks ---------- */
 function stonksTrack(t){
-  var h='<article class="test" id="t-stonks-'+esc(t.id)+'"><div class="test-head"><div><h3>'+esc(t.name)+'</h3><div class="short">5-minute breakout day trading, 10 liquid US stocks and ETFs</div></div><span class="pill running">Running</span></div>';
+  var h='<article class="test" id="t-stonks-'+esc(t.id)+'"><div class="test-head"><div><h3>'+esc(t.name)+'</h3><div class="short">'+esc(t.short||"5-minute breakout day trading, 10 liquid US stocks and ETFs")+'</div></div><span class="pill running">Running</span></div>';
   h+='<div class="metrics">'+metric("Start",usd(t.start,0))+metric("Equity",usd(t.equity))+metric("P&amp;L",sgn(t.pnl)+" ("+pct(t.pnl_pct)+")",cls(t.pnl))+metric("Closed trades",t.trades+(t.win_rate!=null?" ("+n(t.win_rate,0)+"% won)":""))+metric("Profit factor",t.profit_factor==null?"\u2013":n(t.profit_factor,2))+metric("Max drawdown",pct(t.max_dd_pct),cls(t.max_dd_pct))+'</div>'+chart(t.history);
   h+='<div class="minisec">Open positions (0)</div><div class="empty">Flat. Day-trading positions are always closed by the bell, so nothing is held overnight. Results post after the close (about 2:15 PM Arizona time).</div>';
   h+='<div class="minisec">Recent closed trades</div>';
@@ -96,7 +96,7 @@ function viewStonks(d){
   var s=d.stonks;if(!s)return '<div class="card"><p class="empty">Stonks data is not available right now.</p></div>';
   var eq=0,st=0,tr=0;s.tracks.forEach(function(t){eq+=t.equity;st+=t.start;tr+=t.trades;});
   return '<div class="kpis"><div class="kpi"><label>Paper tracks</label><b>'+s.tracks.length+' running</b></div><div class="kpi"><label>Total paper equity</label><b>'+usd(eq,0)+'</b></div><div class="kpi"><label>Total P&amp;L</label><b class="'+cls(eq-st)+'">'+sgn(eq-st)+'</b></div><div class="kpi"><label>Closed trades</label><b>'+tr+'</b></div></div>'+
-   '<div class="card"><div class="ch"><h2>Stock day-trading paper test</h2><span class="mut sm">'+esc(day(s.start))+' &rarr; '+esc(day(s.end))+'</span></div><p class="mut sm">Two parallel $25,000 paper tracks. Fills use modeled slippage and fees. Universe:</p><div class="chips">'+s.universe.map(function(u){return '<span class="chip">'+esc(u)+'</span>';}).join("")+'</div></div>'+
+   '<div class="card"><div class="ch"><h2>Stock day-trading paper test</h2><span class="mut sm">'+esc(day(s.start))+' &rarr; '+esc(day(s.end))+'</span></div><p class="mut sm">' + s.tracks.length + ' parallel $25,000 paper tracks. Fills use modeled slippage and fees. Universe:</p><div class="chips">'+s.universe.map(function(u){return '<span class="chip">'+esc(u)+'</span>';}).join("")+'</div></div>'+
    s.tracks.map(stonksTrack).join("");
 }
 
@@ -104,7 +104,8 @@ function viewStonks(d){
 function viewOptions(d){
   var o=d.options;if(!o)return '<div class="card"><p class="empty">Options data is not available right now.</p></div>';
   var live=o.status==="running";
-  var h='<div class="card"><div class="ch"><h2>Options paper test: long calls with capped risk</h2><span class="pill '+(live?"running":"setup")+'">'+(live?"Running":"Setting up")+'</span></div><p class="mut sm">Only bought calls, so the most you can lose on any trade is the premium paid. Starts with a $10,000 paper account, risking 2% per trade. '+(live?"":"Waiting for the first paper trades; this page fills in automatically.")+'</p></div>';
+  var h='<div class="card"><div class="ch"><h2>Options paper test: long calls with capped risk</h2><span class="pill '+(live?"running":"setup")+'">'+(live?"Running":"Setting up")+'</span></div><p class="mut sm">Long calls and call debit spreads only, so the most you can lose is the premium paid. $10,000 paper account, 2% risk per trade. Setups: discount calls (quality names 25%+ off their 52-week high), RSI(2) oversold calls, and SPY/QQQ bull call spreads. '+(live?"":"Waiting for the first paper trades; this page fills in automatically.")+'</p></div>';
+  if(o.rules&&o.rules.length)h+=rulesBlock(o.rules);
   if(live){
     h+='<div class="kpis"><div class="kpi"><label>Paper equity</label><b>'+usd(o.equity,0)+'</b></div><div class="kpi"><label>P&amp;L</label><b class="'+cls(o.pnl)+'">'+sgn(o.pnl)+'</b></div><div class="kpi"><label>Open positions</label><b>'+o.positions.length+'</b></div><div class="kpi"><label>Closed trades</label><b>'+o.closed.length+'</b></div></div>';
     h+='<div class="card"><div class="ch"><h2>Open positions</h2><span class="mut sm">marked to the bid after each close</span></div>';
