@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-02T07:19:26-07:00",
+ "generated_at": "2026-12-02T07:28:23-07:00",
  "timezone": "America/Phoenix",
  "paper_only": true,
  "summary": {
@@ -9,8 +9,8 @@
   "tests_finished": 0,
   "open_positions": 2,
   "paper_start": 33000.0,
-  "paper_equity": 32978.2,
-  "paper_pnl": -21.8
+  "paper_equity": 32976.75,
+  "paper_pnl": -23.25
  },
  "tests": [
   {
@@ -592,11 +592,11 @@
    "start_time": "2026-11-25T12:20:00-07:00",
    "end_time": "2026-12-02T20:00:00-07:00",
    "start_balance": 5000.0,
-   "equity": 4978.2,
-   "pnl": -21.8,
-   "pnl_pct": -0.44,
+   "equity": 4976.75,
+   "pnl": -23.25,
+   "pnl_pct": -0.46,
    "realized": -26.09,
-   "unrealized": 4.28,
+   "unrealized": 2.83,
    "fees": 41.41,
    "funding": null,
    "closed_trades": 8,
@@ -613,8 +613,8 @@
     {
      "coin": "NEAR",
      "start": 1000.0,
-     "equity": 1010.0,
-     "pnl": 10.0,
+     "equity": 1009.07,
+     "pnl": 9.07,
      "note": null
     },
     {
@@ -627,8 +627,8 @@
     {
      "coin": "AAVE",
      "start": 1000.0,
-     "equity": 1002.4,
-     "pnl": 2.4,
+     "equity": 1001.88,
+     "pnl": 1.88,
      "note": null
     },
     {
@@ -645,13 +645,13 @@
      "coin": "NEAR",
      "side": "long",
      "entry": 3.06699,
-     "last": 3.0957,
+     "last": 3.0891,
      "stop": 2.97076,
      "target": 3.16322,
      "size_units": 141.142,
      "notional": 435.056,
      "risk_usd": 20.1623,
-     "unrealized": 1.88,
+     "unrealized": 0.95,
      "entry_time": "2026-12-02T03:03:34-07:00",
      "kind": "reclaim"
     },
@@ -660,13 +660,13 @@
      "coin": "AAVE",
      "side": "long",
      "entry": 96.1164,
-     "last": 97.06,
+     "last": 96.96,
      "stop": 93.7336,
      "target": 98.5193,
      "size_units": 5.2064,
      "notional": 502.935,
      "risk_usd": 20.0,
-     "unrealized": 2.4,
+     "unrealized": 1.88,
      "entry_time": "2026-12-01T16:10:59-07:00",
      "kind": "reclaim"
     }
@@ -798,6 +798,10 @@
     [
      "2026-12-02T07:19:26-07:00",
      4978.2
+    ],
+    [
+     "2026-12-02T07:28:23-07:00",
+     4976.75
     ]
    ]
   },
