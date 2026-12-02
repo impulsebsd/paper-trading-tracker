@@ -1,16 +1,16 @@
 {
  "schema": 1,
- "generated_at": "2026-12-02T13:05:34-07:00",
+ "generated_at": "2026-12-02T13:15:37-07:00",
  "timezone": "America/Phoenix",
  "paper_only": true,
  "summary": {
   "tests_total": 8,
   "tests_running": 8,
   "tests_finished": 0,
-  "open_positions": 3,
+  "open_positions": 2,
   "paper_start": 33000.0,
-  "paper_equity": 32983.51,
-  "paper_pnl": -16.49
+  "paper_equity": 32985.14,
+  "paper_pnl": -14.86
  },
  "tests": [
   {
@@ -592,29 +592,29 @@
    "start_time": "2026-11-25T12:20:00-07:00",
    "end_time": "2026-12-02T20:00:00-07:00",
    "start_balance": 5000.0,
-   "equity": 4983.51,
-   "pnl": -16.49,
-   "pnl_pct": -0.33,
-   "realized": -26.09,
-   "unrealized": 9.58,
-   "fees": 43.59,
+   "equity": 4985.14,
+   "pnl": -14.86,
+   "pnl_pct": -0.3,
+   "realized": -16.92,
+   "unrealized": 2.05,
+   "fees": 45.82,
    "funding": null,
-   "closed_trades": 8,
-   "wins": 4,
-   "win_rate": 50.0,
+   "closed_trades": 9,
+   "wins": 5,
+   "win_rate": 55.6,
    "accounts": [
     {
      "coin": "ZEC",
      "start": 1000.0,
-     "equity": 1002.96,
-     "pnl": 2.96,
+     "equity": 1002.69,
+     "pnl": 2.69,
      "note": null
     },
     {
      "coin": "NEAR",
      "start": 1000.0,
-     "equity": 1015.23,
-     "pnl": 15.23,
+     "equity": 1017.29,
+     "pnl": 17.29,
      "note": null
     },
     {
@@ -627,8 +627,8 @@
     {
      "coin": "AAVE",
      "start": 1000.0,
-     "equity": 1000.47,
-     "pnl": 0.47,
+     "equity": 1000.32,
+     "pnl": 0.32,
      "note": null
     },
     {
@@ -645,29 +645,14 @@
      "coin": "ZEC",
      "side": "long",
      "entry": 783.44,
-     "last": 790.99,
+     "last": 790.5,
      "stop": 759.157,
      "target": 807.723,
      "size_units": 0.553154,
      "notional": 435.541,
      "risk_usd": 20.0193,
-     "unrealized": 2.0,
+     "unrealized": 1.73,
      "entry_time": "2026-12-02T08:48:03-07:00",
-     "kind": "reclaim"
-    },
-    {
-     "account": "NEAR",
-     "coin": "NEAR",
-     "side": "long",
-     "entry": 3.06699,
-     "last": 3.1328,
-     "stop": 2.97076,
-     "target": 3.16322,
-     "size_units": 141.142,
-     "notional": 435.056,
-     "risk_usd": 20.1623,
-     "unrealized": 7.11,
-     "entry_time": "2026-12-02T03:03:34-07:00",
      "kind": "reclaim"
     },
     {
@@ -675,18 +660,31 @@
      "coin": "AAVE",
      "side": "long",
      "entry": 96.1164,
-     "last": 96.69,
+     "last": 96.66,
      "stop": 93.7336,
      "target": 98.5193,
      "size_units": 5.2064,
      "notional": 502.935,
      "risk_usd": 20.0,
-     "unrealized": 0.47,
+     "unrealized": 0.32,
      "entry_time": "2026-12-01T16:10:59-07:00",
      "kind": "reclaim"
     }
    ],
    "closed": [
+    {
+     "account": "NEAR",
+     "coin": "NEAR",
+     "side": "long",
+     "entry": 3.06699,
+     "exit": 3.16322,
+     "entry_time": "2026-12-02T03:03:34-07:00",
+     "exit_time": "2026-12-02T13:13:37-07:00",
+     "size": 141.142,
+     "pnl": 9.17,
+     "reason": "target",
+     "r": null
+    },
     {
      "account": "SUI",
      "coin": "SUI",
@@ -905,6 +903,10 @@
     [
      "2026-12-02T13:05:34-07:00",
      4983.51
+    ],
+    [
+     "2026-12-02T13:15:37-07:00",
+     4985.14
     ]
    ]
   },
