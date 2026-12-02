@@ -1,0 +1,867 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-02T07:16:49-07:00",
+ "timezone": "America/Phoenix",
+ "paper_only": true,
+ "summary": {
+  "tests_total": 8,
+  "tests_running": 8,
+  "tests_finished": 0,
+  "open_positions": 2,
+  "paper_start": 33000.0,
+  "paper_equity": 32976.2,
+  "paper_pnl": -23.8
+ },
+ "tests": [
+  {
+   "id": "test4",
+   "name": "Test #4 MAIN: breakout trend",
+   "group": "Futures tests",
+   "short": "4h breakout trend, long only, ETH/SOL/XRP/HYPE, $4,000",
+   "rules": [
+    "Idea: ride strong uptrends. Long only.",
+    "Entry: a 4-hour candle closes above the highest high of the previous 20 four-hour candles, the daily close is above its 50-day average, and Bitcoin's 4-hour trend is not down. No entry inside a confirmed sideways range.",
+    "Exit: initial stop 2x the 4-hour average true range (ATR) below entry, then a trailing stop 5x ATR below the best price since entry. No profit target; winners are left to run.",
+    "Risk: 2% of the coin account per trade.",
+    "Backtest: about +14% on years that were not used to tune the rules (max drawdown about -11%). Expect long flat stretches while coins are below their daily 50-day average.",
+    "Paper trading on Coinbase perpetual-style futures prices. Fees 0.02% of trade value per side (minimum $0.15 per contract), plus slippage and hourly funding.",
+    "Each coin has its own $1,000 account. One position per coin. Risk per trade is set so a stopped-out trade loses a fixed % of the account.",
+    "Safety rails: a daily loss limit of -$50 per coin account (no new trades until the next day) and an account stop at $850."
+   ],
+   "kind": "futures",
+   "status": "running",
+   "start_time": "2026-12-01T20:53:02-07:00",
+   "end_time": "2026-12-29T20:00:00-07:00",
+   "start_balance": 4000.0,
+   "equity": 4000.0,
+   "pnl": 0.0,
+   "pnl_pct": 0.0,
+   "realized": 0,
+   "unrealized": 0,
+   "fees": 0.0,
+   "funding": 0.0,
+   "closed_trades": 0,
+   "wins": 0,
+   "win_rate": null,
+   "accounts": [
+    {
+     "coin": "ETH",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "SOL",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "XRP",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "HYPE",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    }
+   ],
+   "positions": [],
+   "closed": [],
+   "watch": [
+    {
+     "coin": "ETH",
+     "price": 1677.31,
+     "daily_ema50": 2001.507001,
+     "above_daily_ema50": false,
+     "regime": "trend watch",
+     "adx4h": 15.1
+    },
+    {
+     "coin": "SOL",
+     "price": 72.39,
+     "daily_ema50": 84.097376,
+     "above_daily_ema50": false,
+     "regime": "trend watch",
+     "adx4h": 11.2
+    },
+    {
+     "coin": "XRP",
+     "price": 0.9392,
+     "daily_ema50": 1.098016,
+     "above_daily_ema50": false,
+     "regime": "trend watch",
+     "adx4h": 11.8
+    },
+    {
+     "coin": "HYPE",
+     "price": 66.73,
+     "daily_ema50": 72.241063,
+     "above_daily_ema50": false,
+     "regime": "trend watch",
+     "adx4h": 15.8
+    }
+   ],
+   "last_run": "2026-12-02T07:01:03-07:00",
+   "history": [
+    [
+     "2026-12-01T20:53:02-07:00",
+     4000.0
+    ]
+   ]
+  },
+  {
+   "id": "test4b",
+   "name": "Test #4B: range-fade shorts",
+   "group": "Futures tests",
+   "short": "Short rejections at long-term resistance in chop, $4,000",
+   "rules": [
+    "Idea: fade the top of a sideways range at long-term resistance. Short only.",
+    "Entry: the market is chopping (4-hour trend strength ADX under 20, 48h and 96h price boxes confirmed), price pokes into the top of the box at a long-term resistance zone, then closes back inside (a rejection), and Bitcoin's 4-hour trend is not up.",
+    "Exit: stop just above the box high; target near the bottom of the box; forced exit after 48 hours.",
+    "Risk: 1% of the coin account per trade (kept small on purpose).",
+    "Backtest: about -3% on unseen years. This is a small live check of the idea, not an expected winner.",
+    "Paper trading on Coinbase perpetual-style futures prices. Fees 0.02% of trade value per side (minimum $0.15 per contract), plus slippage and hourly funding.",
+    "Each coin has its own $1,000 account. One position per coin. Risk per trade is set so a stopped-out trade loses a fixed % of the account.",
+    "Safety rails: a daily loss limit of -$50 per coin account (no new trades until the next day) and an account stop at $850."
+   ],
+   "kind": "futures",
+   "status": "running",
+   "start_time": "2026-12-01T20:53:04-07:00",
+   "end_time": "2026-12-29T20:00:00-07:00",
+   "start_balance": 4000.0,
+   "equity": 4000.0,
+   "pnl": 0.0,
+   "pnl_pct": 0.0,
+   "realized": 0,
+   "unrealized": 0,
+   "fees": 0.0,
+   "funding": 0.0,
+   "closed_trades": 0,
+   "wins": 0,
+   "win_rate": null,
+   "accounts": [
+    {
+     "coin": "ETH",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "SOL",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "XRP",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "HYPE",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    }
+   ],
+   "positions": [],
+   "closed": [],
+   "watch": [
+    {
+     "coin": "ETH",
+     "price": 1677.31,
+     "daily_ema50": 2001.507001,
+     "above_daily_ema50": false,
+     "regime": "no chop zone",
+     "adx4h": 15.1
+    },
+    {
+     "coin": "SOL",
+     "price": 72.39,
+     "daily_ema50": 84.097376,
+     "above_daily_ema50": false,
+     "regime": "no chop zone",
+     "adx4h": 11.2
+    },
+    {
+     "coin": "XRP",
+     "price": 0.9392,
+     "daily_ema50": 1.098016,
+     "above_daily_ema50": false,
+     "regime": "no chop zone",
+     "adx4h": 11.8
+    },
+    {
+     "coin": "HYPE",
+     "price": 66.73,
+     "daily_ema50": 72.241063,
+     "above_daily_ema50": false,
+     "regime": "no chop zone",
+     "adx4h": 15.8
+    }
+   ],
+   "last_run": "2026-12-02T07:01:02-07:00",
+   "history": [
+    [
+     "2026-12-01T20:53:04-07:00",
+     4000.0
+    ]
+   ]
+  },
+  {
+   "id": "test5-4x",
+   "name": "Test #5: 4x ATR trail",
+   "group": "Futures tests",
+   "short": "Test #4 MAIN with a 4x ATR trailing stop, $4,000",
+   "rules": [
+    "Same rules as Test #4 MAIN: 4-hour breakout above the previous 20-candle high, daily close above its 50-day average, Bitcoin 4-hour trend not down, long only, initial stop 2x ATR, 2% risk.",
+    "The ONLY difference between the three copies is the trailing stop width: 4x ATR here (the others use the remaining two of 4x / 6x / 8x).",
+    "Judged at the end by return divided by the size of the worst drawdown. A copy with fewer than 3 closed trades is inconclusive; a near tie keeps the 5x default.",
+    "Paper trading on Coinbase perpetual-style futures prices. Fees 0.02% of trade value per side (minimum $0.15 per contract), plus slippage and hourly funding.",
+    "Each coin has its own $1,000 account. One position per coin. Risk per trade is set so a stopped-out trade loses a fixed % of the account.",
+    "Safety rails: a daily loss limit of -$50 per coin account (no new trades until the next day) and an account stop at $850."
+   ],
+   "kind": "futures",
+   "status": "running",
+   "start_time": "2026-12-02T07:11:34-07:00",
+   "end_time": "2026-12-30T20:00:00-07:00",
+   "start_balance": 4000.0,
+   "equity": 4000.0,
+   "pnl": 0.0,
+   "pnl_pct": 0.0,
+   "realized": 0,
+   "unrealized": 0,
+   "fees": 0.0,
+   "funding": 0.0,
+   "closed_trades": 0,
+   "wins": 0,
+   "win_rate": null,
+   "accounts": [
+    {
+     "coin": "ETH",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "SOL",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "XRP",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "HYPE",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    }
+   ],
+   "positions": [],
+   "closed": [],
+   "watch": [
+    {
+     "coin": "ETH",
+     "price": 1677.31,
+     "daily_ema50": 2001.507001,
+     "above_daily_ema50": false,
+     "regime": "trend watch",
+     "adx4h": 15.1
+    },
+    {
+     "coin": "SOL",
+     "price": 72.39,
+     "daily_ema50": 84.097376,
+     "above_daily_ema50": false,
+     "regime": "trend watch",
+     "adx4h": 11.2
+    },
+    {
+     "coin": "XRP",
+     "price": 0.9392,
+     "daily_ema50": 1.098016,
+     "above_daily_ema50": false,
+     "regime": "trend watch",
+     "adx4h": 11.8
+    },
+    {
+     "coin": "HYPE",
+     "price": 66.73,
+     "daily_ema50": 72.241063,
+     "above_daily_ema50": false,
+     "regime": "trend watch",
+     "adx4h": 15.8
+    }
+   ],
+   "last_run": "2026-12-02T07:11:45-07:00",
+   "history": [
+    [
+     "2026-12-02T07:11:34-07:00",
+     4000.0
+    ]
+   ]
+  },
+  {
+   "id": "test5-6x",
+   "name": "Test #5: 6x ATR trail",
+   "group": "Futures tests",
+   "short": "Test #4 MAIN with a 6x ATR trailing stop, $4,000",
+   "rules": [
+    "Same rules as Test #4 MAIN: 4-hour breakout above the previous 20-candle high, daily close above its 50-day average, Bitcoin 4-hour trend not down, long only, initial stop 2x ATR, 2% risk.",
+    "The ONLY difference between the three copies is the trailing stop width: 6x ATR here (the others use the remaining two of 4x / 6x / 8x).",
+    "Judged at the end by return divided by the size of the worst drawdown. A copy with fewer than 3 closed trades is inconclusive; a near tie keeps the 5x default.",
+    "Paper trading on Coinbase perpetual-style futures prices. Fees 0.02% of trade value per side (minimum $0.15 per contract), plus slippage and hourly funding.",
+    "Each coin has its own $1,000 account. One position per coin. Risk per trade is set so a stopped-out trade loses a fixed % of the account.",
+    "Safety rails: a daily loss limit of -$50 per coin account (no new trades until the next day) and an account stop at $850."
+   ],
+   "kind": "futures",
+   "status": "running",
+   "start_time": "2026-12-02T07:11:35-07:00",
+   "end_time": "2026-12-30T20:00:00-07:00",
+   "start_balance": 4000.0,
+   "equity": 4000.0,
+   "pnl": 0.0,
+   "pnl_pct": 0.0,
+   "realized": 0,
+   "unrealized": 0,
+   "fees": 0.0,
+   "funding": 0.0,
+   "closed_trades": 0,
+   "wins": 0,
+   "win_rate": null,
+   "accounts": [
+    {
+     "coin": "ETH",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "SOL",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "XRP",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "HYPE",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    }
+   ],
+   "positions": [],
+   "closed": [],
+   "watch": [
+    {
+     "coin": "ETH",
+     "price": 1677.31,
+     "daily_ema50": 2001.507001,
+     "above_daily_ema50": false,
+     "regime": "trend watch",
+     "adx4h": 15.1
+    },
+    {
+     "coin": "SOL",
+     "price": 72.39,
+     "daily_ema50": 84.097376,
+     "above_daily_ema50": false,
+     "regime": "trend watch",
+     "adx4h": 11.2
+    },
+    {
+     "coin": "XRP",
+     "price": 0.9392,
+     "daily_ema50": 1.098016,
+     "above_daily_ema50": false,
+     "regime": "trend watch",
+     "adx4h": 11.8
+    },
+    {
+     "coin": "HYPE",
+     "price": 66.73,
+     "daily_ema50": 72.241063,
+     "above_daily_ema50": false,
+     "regime": "trend watch",
+     "adx4h": 15.8
+    }
+   ],
+   "last_run": "2026-12-02T07:11:45-07:00",
+   "history": [
+    [
+     "2026-12-02T07:11:35-07:00",
+     4000.0
+    ]
+   ]
+  },
+  {
+   "id": "test5-8x",
+   "name": "Test #5: 8x ATR trail",
+   "group": "Futures tests",
+   "short": "Test #4 MAIN with an 8x ATR trailing stop, $4,000",
+   "rules": [
+    "Same rules as Test #4 MAIN: 4-hour breakout above the previous 20-candle high, daily close above its 50-day average, Bitcoin 4-hour trend not down, long only, initial stop 2x ATR, 2% risk.",
+    "The ONLY difference between the three copies is the trailing stop width: 8x ATR here (the others use the remaining two of 4x / 6x / 8x).",
+    "Judged at the end by return divided by the size of the worst drawdown. A copy with fewer than 3 closed trades is inconclusive; a near tie keeps the 5x default.",
+    "Paper trading on Coinbase perpetual-style futures prices. Fees 0.02% of trade value per side (minimum $0.15 per contract), plus slippage and hourly funding.",
+    "Each coin has its own $1,000 account. One position per coin. Risk per trade is set so a stopped-out trade loses a fixed % of the account.",
+    "Safety rails: a daily loss limit of -$50 per coin account (no new trades until the next day) and an account stop at $850."
+   ],
+   "kind": "futures",
+   "status": "running",
+   "start_time": "2026-12-02T07:11:36-07:00",
+   "end_time": "2026-12-30T20:00:00-07:00",
+   "start_balance": 4000.0,
+   "equity": 4000.0,
+   "pnl": 0.0,
+   "pnl_pct": 0.0,
+   "realized": 0,
+   "unrealized": 0,
+   "fees": 0.0,
+   "funding": 0.0,
+   "closed_trades": 0,
+   "wins": 0,
+   "win_rate": null,
+   "accounts": [
+    {
+     "coin": "ETH",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "SOL",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "XRP",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "HYPE",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    }
+   ],
+   "positions": [],
+   "closed": [],
+   "watch": [
+    {
+     "coin": "ETH",
+     "price": 1677.31,
+     "daily_ema50": 2001.507001,
+     "above_daily_ema50": false,
+     "regime": "trend watch",
+     "adx4h": 15.1
+    },
+    {
+     "coin": "SOL",
+     "price": 72.39,
+     "daily_ema50": 84.097376,
+     "above_daily_ema50": false,
+     "regime": "trend watch",
+     "adx4h": 11.2
+    },
+    {
+     "coin": "XRP",
+     "price": 0.9392,
+     "daily_ema50": 1.098016,
+     "above_daily_ema50": false,
+     "regime": "trend watch",
+     "adx4h": 11.8
+    },
+    {
+     "coin": "HYPE",
+     "price": 66.73,
+     "daily_ema50": 72.241063,
+     "above_daily_ema50": false,
+     "regime": "trend watch",
+     "adx4h": 15.8
+    }
+   ],
+   "last_run": "2026-12-02T07:11:45-07:00",
+   "history": [
+    [
+     "2026-12-02T07:11:36-07:00",
+     4000.0
+    ]
+   ]
+  },
+  {
+   "id": "multi-coin-1",
+   "name": "Multi-coin 1: breakout trend, 23 coins",
+   "group": "Futures tests",
+   "short": "Test #4 MAIN rules on a gated 23-coin universe, one $5,000 portfolio",
+   "rules": [
+    "Idea: Test #4 MAIN's breakout-trend rules, long only, across a universe of 23 liquid Coinbase futures coins sharing one $5,000 portfolio.",
+    "Universe gate: a coin is tradable only with at least $25M daily volume, a tight spread (0.1% max) and 30+ days of history.",
+    "Ranking: when several coins break out at once, the strongest breakout (distance above the prior 20-candle high, measured in ATR) goes first.",
+    "Portfolio limits: risk 1.5% per trade, total open risk ('heat') capped at 6%, at most 4 positions, total exposure at most 2x equity. Daily loss limit -$250, account stop at $4,250.",
+    "Exits: initial stop 2x 4-hour ATR, then a trailing stop 5x ATR below the best price. No target."
+   ],
+   "kind": "futures",
+   "status": "running",
+   "start_time": "2026-12-02T07:13:56-07:00",
+   "end_time": "2026-12-30T20:00:00-07:00",
+   "start_balance": 5000.0,
+   "equity": 5000.0,
+   "pnl": 0.0,
+   "pnl_pct": 0.0,
+   "realized": 0,
+   "unrealized": 0,
+   "fees": 0.0,
+   "funding": 0.0,
+   "closed_trades": 0,
+   "wins": 0,
+   "win_rate": null,
+   "accounts": [
+    {
+     "coin": "Portfolio",
+     "start": 5000.0,
+     "equity": 5000.0,
+     "pnl": 0.0,
+     "note": null
+    }
+   ],
+   "positions": [],
+   "closed": [],
+   "watch": [],
+   "portfolio_note": "Open risk (heat) 0.0% of 6.0% cap, 0 of 4 positions",
+   "universe_size": 23,
+   "history": [
+    [
+     "2026-12-02T07:13:56-07:00",
+     5000.0
+    ]
+   ]
+  },
+  {
+   "id": "alt3",
+   "name": "Alt3: alt-coin spot",
+   "group": "Spot tests",
+   "short": "5 alt-coins, short-term spot dip buys, $1,000 each",
+   "rules": [
+    "Idea: short-term spot trading of five alt-coins (ZEC, NEAR, SUI, AAVE, VVV), long only, no leverage. Goal: +5% per account from repeated buy-low / sell-high round trips.",
+    "Entries are limit buys: either a 'reclaim' (price dips below its lower Bollinger band then closes back above, in an uptrend) or a 'breakout retest' (strong breakout above the prior 24h high on high volume).",
+    "Exit: take-profit about 2x the hourly ATR (at least 2.5%) above entry, stop 2x hourly ATR below. After 24 hours a position is held only while the 4-hour trend stays up.",
+    "Risk: 2% of the account per trade. Fees modeled at 0.5% maker / 0.9% taker, the biggest headwind. At +5% an account locks in and halves its risk.",
+    "Window: ended Dec 2 at 8 PM Arizona time; any open position is marked out at the market."
+   ],
+   "kind": "spot",
+   "status": "running",
+   "start_time": "2026-11-25T12:20:00-07:00",
+   "end_time": "2026-12-02T20:00:00-07:00",
+   "start_balance": 5000.0,
+   "equity": 4976.2,
+   "pnl": -23.8,
+   "pnl_pct": -0.48,
+   "realized": -26.09,
+   "unrealized": 2.27,
+   "fees": 41.41,
+   "funding": null,
+   "closed_trades": 8,
+   "wins": 4,
+   "win_rate": 50.0,
+   "accounts": [
+    {
+     "coin": "ZEC",
+     "start": 1000.0,
+     "equity": 1000.96,
+     "pnl": 0.96,
+     "note": null
+    },
+    {
+     "coin": "NEAR",
+     "start": 1000.0,
+     "equity": 1008.77,
+     "pnl": 8.77,
+     "note": null
+    },
+    {
+     "coin": "SUI",
+     "start": 1000.0,
+     "equity": 980.09,
+     "pnl": -19.91,
+     "note": null
+    },
+    {
+     "coin": "AAVE",
+     "start": 1000.0,
+     "equity": 1001.62,
+     "pnl": 1.62,
+     "note": null
+    },
+    {
+     "coin": "VVV",
+     "start": 1000.0,
+     "equity": 984.76,
+     "pnl": -15.24,
+     "note": null
+    }
+   ],
+   "positions": [
+    {
+     "account": "NEAR",
+     "coin": "NEAR",
+     "side": "long",
+     "entry": 3.06699,
+     "last": 3.087,
+     "stop": 2.97076,
+     "target": 3.16322,
+     "size_units": 141.142,
+     "notional": 435.056,
+     "risk_usd": 20.1623,
+     "unrealized": 0.65,
+     "entry_time": "2026-12-02T03:03:34-07:00",
+     "kind": "reclaim"
+    },
+    {
+     "account": "AAVE",
+     "coin": "AAVE",
+     "side": "long",
+     "entry": 96.1164,
+     "last": 96.91,
+     "stop": 93.7336,
+     "target": 98.5193,
+     "size_units": 5.2064,
+     "notional": 502.935,
+     "risk_usd": 20.0,
+     "unrealized": 1.62,
+     "entry_time": "2026-12-01T16:10:59-07:00",
+     "kind": "reclaim"
+    }
+   ],
+   "closed": [
+    {
+     "account": "SUI",
+     "coin": "SUI",
+     "side": "long",
+     "entry": 0.675579,
+     "exit": 0.661138,
+     "entry_time": "2026-12-01T07:00:37-07:00",
+     "exit_time": "2026-12-01T20:32:07-07:00",
+     "size": 836.937,
+     "pnl": -19.91,
+     "reason": "stop",
+     "r": null
+    },
+    {
+     "account": "ZEC",
+     "coin": "ZEC",
+     "side": "long",
+     "entry": 873.71,
+     "exit": 835.843,
+     "entry_time": "2026-12-01T11:45:43-07:00",
+     "exit_time": "2026-12-01T15:08:35-07:00",
+     "size": 0.463146,
+     "pnl": -23.06,
+     "reason": "stop",
+     "r": null
+    },
+    {
+     "account": "ZEC",
+     "coin": "ZEC",
+     "side": "long",
+     "entry": 817.644,
+     "exit": 858.387,
+     "entry_time": "2026-11-30T15:33:59-07:00",
+     "exit_time": "2026-11-30T19:50:59-07:00",
+     "size": 0.380112,
+     "pnl": 12.29,
+     "reason": "target",
+     "r": null
+    },
+    {
+     "account": "ZEC",
+     "coin": "ZEC",
+     "side": "long",
+     "entry": 771.932,
+     "exit": 807.761,
+     "entry_time": "2026-11-29T18:26:47-07:00",
+     "exit_time": "2026-11-30T15:13:09-07:00",
+     "size": 0.420082,
+     "pnl": 11.72,
+     "reason": "target",
+     "r": null
+    },
+    {
+     "account": "VVV",
+     "coin": "VVV",
+     "side": "long",
+     "entry": 26.2612,
+     "exit": 25.0904,
+     "entry_time": "2026-11-28T11:14:59-07:00",
+     "exit_time": "2026-11-29T01:40:04-07:00",
+     "size": null,
+     "pnl": -24.6,
+     "reason": "stop",
+     "r": null
+    },
+    {
+     "account": "VVV",
+     "coin": "VVV",
+     "side": "long",
+     "entry": 25.4157,
+     "exit": 26.6878,
+     "entry_time": "2026-11-27T16:13:59-07:00",
+     "exit_time": "2026-11-28T01:31:58-07:00",
+     "size": null,
+     "pnl": 12.14,
+     "reason": "target",
+     "r": null
+    },
+    {
+     "account": "VVV",
+     "coin": "VVV",
+     "side": "long",
+     "entry": 26.5111,
+     "exit": 26.5596,
+     "entry_time": "2026-11-26T08:32:04-07:00",
+     "exit_time": "2026-11-27T08:30:00-07:00",
+     "size": null,
+     "pnl": -2.79,
+     "reason": "time",
+     "r": null
+    },
+    {
+     "account": "NEAR",
+     "coin": "NEAR",
+     "side": "long",
+     "entry": 3.00999,
+     "exit": 3.09268,
+     "entry_time": "2026-11-26T08:32:33-07:00",
+     "exit_time": "2026-11-26T11:27:59-07:00",
+     "size": 155.769,
+     "pnl": 8.12,
+     "reason": "target",
+     "r": null
+    }
+   ],
+   "watch": [],
+   "history": [
+    [
+     "2026-12-01T11:58:00-07:00",
+     5009.73
+    ],
+    [
+     "2026-12-01T20:00:00-07:00",
+     4972.21
+    ],
+    [
+     "2026-12-02T07:16:49-07:00",
+     4976.2
+    ]
+   ]
+  },
+  {
+   "id": "spot-trend-1",
+   "name": "Spot trend 1: BTC/ETH/SOL daily trend",
+   "group": "Spot tests",
+   "short": "Daily trend + Bitcoin 200-day gate, volatility-sized, $3,000",
+   "rules": [
+    "Idea: a slow daily trend follower on spot BTC, ETH and SOL, $1,000 per coin, long only, no leverage.",
+    "Once per day (5 PM Arizona), a coin is held only if its daily 20-day average is above its 50-day average AND Bitcoin's price is above its 200-day average. If Bitcoin is below that line the whole portfolio sits in cash.",
+    "Size: the position is scaled to a 40% annual volatility target (never more than 100% of the coin's $1,000). It only rebalances when the target differs by 20% or more of the account.",
+    "Costs: 0.9% taker fee plus 0.05% slippage on every fill. No stops or targets: exits come from the daily rule.",
+    "Backtest: roughly +28% from 2024 to now with drawdowns near -35%. A 10-week window is far too short to prove anything; expect long cash stretches."
+   ],
+   "kind": "spot",
+   "status": "running",
+   "start_time": "2026-12-02T07:13:26-07:00",
+   "end_time": "2027-02-10T20:00:00-07:00",
+   "start_balance": 3000.0,
+   "equity": 3000.0,
+   "pnl": 0.0,
+   "pnl_pct": 0.0,
+   "realized": 0,
+   "unrealized": 0,
+   "fees": 0.0,
+   "funding": null,
+   "closed_trades": 0,
+   "wins": 0,
+   "win_rate": null,
+   "accounts": [
+    {
+     "coin": "BTC",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "ETH",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "SOL",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    }
+   ],
+   "positions": [],
+   "closed": [],
+   "watch": [
+    {
+     "coin": "BTC",
+     "price": 59626.54,
+     "daily_ema50": null,
+     "sma200": 71378.95,
+     "regime": "BTC below 200-day: all cash",
+     "above_daily_ema50": false,
+     "adx4h": null
+    }
+   ],
+   "history": [
+    [
+     "2026-12-02T07:13:27-07:00",
+     3000.0
+    ]
+   ]
+  }
+ ]
+}
