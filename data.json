@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-02T10:41:32-07:00",
+ "generated_at": "2026-12-02T10:51:35-07:00",
  "timezone": "America/Phoenix",
  "paper_only": true,
  "summary": {
@@ -9,8 +9,8 @@
   "tests_finished": 0,
   "open_positions": 3,
   "paper_start": 33000.0,
-  "paper_equity": 32977.99,
-  "paper_pnl": -22.01
+  "paper_equity": 32978.73,
+  "paper_pnl": -21.27
  },
  "tests": [
   {
@@ -592,11 +592,11 @@
    "start_time": "2026-11-25T12:20:00-07:00",
    "end_time": "2026-12-02T20:00:00-07:00",
    "start_balance": 5000.0,
-   "equity": 4977.99,
-   "pnl": -22.01,
-   "pnl_pct": -0.44,
+   "equity": 4978.73,
+   "pnl": -21.27,
+   "pnl_pct": -0.43,
    "realized": -26.09,
-   "unrealized": 4.06,
+   "unrealized": 4.8,
    "fees": 43.59,
    "funding": null,
    "closed_trades": 8,
@@ -606,15 +606,15 @@
     {
      "coin": "ZEC",
      "start": 1000.0,
-     "equity": 1001.51,
-     "pnl": 1.51,
+     "equity": 1001.78,
+     "pnl": 1.78,
      "note": null
     },
     {
      "coin": "NEAR",
      "start": 1000.0,
-     "equity": 1011.73,
-     "pnl": 11.73,
+     "equity": 1012.04,
+     "pnl": 12.04,
      "note": null
     },
     {
@@ -627,8 +627,8 @@
     {
      "coin": "AAVE",
      "start": 1000.0,
-     "equity": 999.9,
-     "pnl": -0.1,
+     "equity": 1000.06,
+     "pnl": 0.06,
      "note": null
     },
     {
@@ -645,13 +645,13 @@
      "coin": "ZEC",
      "side": "long",
      "entry": 783.44,
-     "last": 788.37,
+     "last": 788.86,
      "stop": 759.157,
      "target": 807.723,
      "size_units": 0.553154,
      "notional": 435.541,
      "risk_usd": 20.0193,
-     "unrealized": 0.55,
+     "unrealized": 0.82,
      "entry_time": "2026-12-02T08:48:03-07:00",
      "kind": "reclaim"
     },
@@ -660,13 +660,13 @@
      "coin": "NEAR",
      "side": "long",
      "entry": 3.06699,
-     "last": 3.108,
+     "last": 3.1102,
      "stop": 2.97076,
      "target": 3.16322,
      "size_units": 141.142,
      "notional": 435.056,
      "risk_usd": 20.1623,
-     "unrealized": 3.61,
+     "unrealized": 3.92,
      "entry_time": "2026-12-02T03:03:34-07:00",
      "kind": "reclaim"
     },
@@ -675,13 +675,13 @@
      "coin": "AAVE",
      "side": "long",
      "entry": 96.1164,
-     "last": 96.58,
+     "last": 96.61,
      "stop": 93.7336,
      "target": 98.5193,
      "size_units": 5.2064,
      "notional": 502.935,
      "risk_usd": 20.0,
-     "unrealized": -0.1,
+     "unrealized": 0.06,
      "entry_time": "2026-12-01T16:10:59-07:00",
      "kind": "reclaim"
     }
@@ -869,6 +869,10 @@
     [
      "2026-12-02T10:41:32-07:00",
      4977.99
+    ],
+    [
+     "2026-12-02T10:51:35-07:00",
+     4978.73
     ]
    ]
   },
