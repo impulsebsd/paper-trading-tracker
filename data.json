@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-02T15:36:01-07:00",
+ "generated_at": "2026-12-02T15:39:43-07:00",
  "timezone": "America/Phoenix",
  "paper_only": true,
  "summary": {
@@ -9,8 +9,8 @@
   "tests_finished": 0,
   "open_positions": 2,
   "paper_start": 33000.0,
-  "paper_equity": 32975.01,
-  "paper_pnl": -24.99
+  "paper_equity": 32973.31,
+  "paper_pnl": -26.69
  },
  "tests": [
   {
@@ -592,11 +592,11 @@
    "start_time": "2026-11-25T12:20:00-07:00",
    "end_time": "2026-12-02T20:00:00-07:00",
    "start_balance": 5000.0,
-   "equity": 4975.01,
-   "pnl": -24.99,
-   "pnl_pct": -0.5,
+   "equity": 4973.31,
+   "pnl": -26.69,
+   "pnl_pct": -0.53,
    "realized": -16.92,
-   "unrealized": -8.09,
+   "unrealized": -9.78,
    "fees": 45.82,
    "funding": null,
    "closed_trades": 9,
@@ -606,8 +606,8 @@
     {
      "coin": "ZEC",
      "start": 1000.0,
-     "equity": 996.36,
-     "pnl": -3.64,
+     "equity": 995.39,
+     "pnl": -4.61,
      "note": null
     },
     {
@@ -627,8 +627,8 @@
     {
      "coin": "AAVE",
      "start": 1000.0,
-     "equity": 996.51,
-     "pnl": -3.49,
+     "equity": 995.79,
+     "pnl": -4.21,
      "note": null
     },
     {
@@ -645,13 +645,13 @@
      "coin": "ZEC",
      "side": "long",
      "entry": 783.44,
-     "last": 779.06,
+     "last": 777.3,
      "stop": 759.157,
      "target": 807.723,
      "size_units": 0.553154,
      "notional": 435.541,
      "risk_usd": 20.0193,
-     "unrealized": -4.6,
+     "unrealized": -5.57,
      "entry_time": "2026-12-02T08:48:03-07:00",
      "kind": "reclaim"
     },
@@ -660,13 +660,13 @@
      "coin": "AAVE",
      "side": "long",
      "entry": 96.1164,
-     "last": 95.93,
+     "last": 95.79,
      "stop": 93.7336,
      "target": 98.5193,
      "size_units": 5.2064,
      "notional": 502.935,
      "risk_usd": 20.0,
-     "unrealized": -3.49,
+     "unrealized": -4.21,
      "entry_time": "2026-12-01T16:10:59-07:00",
      "kind": "reclaim"
     }
@@ -943,6 +943,14 @@
     [
      "2026-12-02T15:36:01-07:00",
      4975.01
+    ],
+    [
+     "2026-12-02T15:38:22-07:00",
+     4974.25
+    ],
+    [
+     "2026-12-02T15:39:43-07:00",
+     4973.31
     ]
    ]
   },
@@ -1016,5 +1024,473 @@
     ]
    ]
   }
- ]
+ ],
+ "stonks": {
+  "status": "running",
+  "start": "2026-12-02",
+  "end": "2027-01-29",
+  "universe": [
+   "SPY",
+   "QQQ",
+   "AAPL",
+   "NVDA",
+   "TSLA",
+   "AMD",
+   "META",
+   "MSFT",
+   "AMZN",
+   "GOOGL"
+  ],
+  "tracks": [
+   {
+    "id": "v1",
+    "name": "v1 Long-only breakout",
+    "rules": [
+     "5-minute breakout above the prior 30-bar high, long only, 10:00-15:00 ET.",
+     "Needs yesterday's close above its 50-day average and SPY's intraday trend not down.",
+     "Stop 3x ATR, then a 5x ATR trailing stop. Flat by the bell, no overnight.",
+     "Risk 1% per trade, max 4 positions."
+    ],
+    "start": 25000.0,
+    "equity": 24859.53,
+    "pnl": -140.47,
+    "pnl_pct": -0.56,
+    "trades": 3,
+    "win_rate": 0.0,
+    "profit_factor": 0.0,
+    "max_dd_pct": -0.56,
+    "history": [
+     [
+      "2026-12-02T07:30:00-07:00",
+      25000.0
+     ],
+     [
+      "2026-12-02T11:55:00-07:00",
+      24913.44
+     ],
+     [
+      "2026-12-02T13:20:00-07:00",
+      24870.73
+     ],
+     [
+      "2026-12-02T13:55:00-07:00",
+      24859.53
+     ]
+    ],
+    "closed": [
+     {
+      "coin": "TSLA",
+      "side": "long",
+      "entry": 424.7637,
+      "exit": 424.3903,
+      "shares": 29.0,
+      "pnl": -11.2,
+      "r": -0.132,
+      "reason": "stop",
+      "entry_time": "2026-12-02T11:00:00-07:00",
+      "exit_time": "2026-12-02T13:55:00-07:00"
+     },
+     {
+      "coin": "AAPL",
+      "side": "long",
+      "entry": 352.0878,
+      "exit": 350.8779,
+      "shares": 35.0,
+      "pnl": -42.71,
+      "r": -1.0,
+      "reason": "stop",
+      "entry_time": "2026-12-02T12:10:00-07:00",
+      "exit_time": "2026-12-02T13:20:00-07:00"
+     },
+     {
+      "coin": "META",
+      "side": "long",
+      "entry": 647.4421,
+      "exit": 642.9054,
+      "shares": 19.0,
+      "pnl": -86.56,
+      "r": -1.0,
+      "reason": "stop",
+      "entry_time": "2026-12-02T10:45:00-07:00",
+      "exit_time": "2026-12-02T11:55:00-07:00"
+     }
+    ],
+    "open": []
+   },
+   {
+    "id": "v2",
+    "name": "v2 Long + short, SPY VWAP regime",
+    "rules": [
+     "Same breakout core as v1, plus mirrored shorts on breakdowns.",
+     "Longs only when SPY is above its session VWAP; shorts only when below.",
+     "3.5 bps slippage per side modeled, 1% risk, 4% open-risk cap.",
+     "Walk-forward test: +6.8% (max DD -3.2%); most of that came from shorts in a falling market."
+    ],
+    "start": 25000.0,
+    "equity": 24653.77,
+    "pnl": -346.23,
+    "pnl_pct": -1.38,
+    "trades": 6,
+    "win_rate": 0.0,
+    "profit_factor": 0.0,
+    "max_dd_pct": -1.38,
+    "history": [
+     [
+      "2026-12-02T07:30:00-07:00",
+      25000.0
+     ],
+     [
+      "2026-12-02T09:15:00-07:00",
+      24984.74
+     ],
+     [
+      "2026-12-02T10:25:00-07:00",
+      24891.54
+     ],
+     [
+      "2026-12-02T10:40:00-07:00",
+      24804.07
+     ],
+     [
+      "2026-12-02T11:35:00-07:00",
+      24715.06
+     ],
+     [
+      "2026-12-02T13:20:00-07:00",
+      24669.89
+     ],
+     [
+      "2026-12-02T13:55:00-07:00",
+      24653.77
+     ]
+    ],
+    "closed": [
+     {
+      "coin": "TSLA",
+      "side": "long",
+      "entry": 424.8487,
+      "exit": 424.3054,
+      "shares": 29.0,
+      "pnl": -16.12,
+      "r": -0.175,
+      "reason": "stop",
+      "entry_time": "2026-12-02T11:00:00-07:00",
+      "exit_time": "2026-12-02T13:55:00-07:00"
+     },
+     {
+      "coin": "AAPL",
+      "side": "long",
+      "entry": 352.1582,
+      "exit": 350.8781,
+      "shares": 35.0,
+      "pnl": -45.17,
+      "r": -0.913,
+      "reason": "stop",
+      "entry_time": "2026-12-02T12:10:00-07:00",
+      "exit_time": "2026-12-02T13:20:00-07:00"
+     },
+     {
+      "coin": "META",
+      "side": "long",
+      "entry": 647.5715,
+      "exit": 642.9063,
+      "shares": 19.0,
+      "pnl": -89.01,
+      "r": -0.954,
+      "reason": "stop",
+      "entry_time": "2026-12-02T10:45:00-07:00",
+      "exit_time": "2026-12-02T11:35:00-07:00"
+     },
+     {
+      "coin": "GOOGL",
+      "side": "short",
+      "entry": 291.8378,
+      "exit": 293.9117,
+      "shares": 42.0,
+      "pnl": -87.47,
+      "r": -0.616,
+      "reason": "stop",
+      "entry_time": "2026-12-02T08:20:00-07:00",
+      "exit_time": "2026-12-02T10:40:00-07:00"
+     },
+     {
+      "coin": "QQQ",
+      "side": "short",
+      "entry": 662.2581,
+      "exit": 667.4159,
+      "shares": 18.0,
+      "pnl": -93.2,
+      "r": -0.957,
+      "reason": "stop",
+      "entry_time": "2026-12-02T08:25:00-07:00",
+      "exit_time": "2026-12-02T10:25:00-07:00"
+     },
+     {
+      "coin": "NVDA",
+      "side": "short",
+      "entry": 149.3827,
+      "exit": 152.4294,
+      "shares": 5.0,
+      "pnl": -15.26,
+      "r": -0.984,
+      "reason": "stop",
+      "entry_time": "2026-12-02T08:25:00-07:00",
+      "exit_time": "2026-12-02T09:15:00-07:00"
+     }
+    ],
+    "open": []
+   }
+  ]
+ },
+ "options": {
+  "status": "running",
+  "start_balance": 10000.0,
+  "equity": 10000.0,
+  "pnl": 0.0,
+  "scenarios": [
+   {
+    "id": "S1_cheap_lowprice",
+    "name": "Cheap calls, $1-20 stocks",
+    "mode": "shadow",
+    "dte": 44,
+    "delta": 0.35,
+    "tp": 1.0,
+    "sl": 0.6,
+    "universe_size": 50,
+    "oos_trades": 503,
+    "oos_win_rate": 21.0,
+    "oos_pf": 0.46,
+    "oos_ret_pct": -94.0,
+    "oos_dd_pct": -94.0
+   },
+   {
+    "id": "S2_momentum",
+    "name": "Momentum breakout calls",
+    "mode": "shadow",
+    "dte": 40,
+    "delta": 0.4,
+    "tp": 1.0,
+    "sl": 0.5,
+    "universe_size": 11,
+    "oos_trades": 295,
+    "oos_win_rate": 27.0,
+    "oos_pf": 0.92,
+    "oos_ret_pct": -18.0,
+    "oos_dd_pct": -41.0
+   },
+   {
+    "id": "S3_post_earn",
+    "name": "Post-earnings IV-crush dip calls",
+    "mode": "shadow",
+    "dte": 37,
+    "delta": 0.5,
+    "tp": 0.5,
+    "sl": 0.5,
+    "universe_size": 11,
+    "oos_trades": 42,
+    "oos_win_rate": 36.0,
+    "oos_pf": 0.77,
+    "oos_ret_pct": -7.0,
+    "oos_dd_pct": -13.0
+   },
+   {
+    "id": "S4_rsi2",
+    "name": "Oversold RSI(2) mean-reversion calls",
+    "mode": "paper",
+    "dte": 30,
+    "delta": 0.5,
+    "tp": 0.5,
+    "sl": null,
+    "universe_size": 11,
+    "oos_trades": 364,
+    "oos_win_rate": 60.0,
+    "oos_pf": 1.44,
+    "oos_ret_pct": 57.0,
+    "oos_dd_pct": -11.0
+   },
+   {
+    "id": "S5_leaps",
+    "name": "LEAPS deep-ITM stock substitute",
+    "mode": "shadow",
+    "dte": 365,
+    "delta": 0.8,
+    "tp": null,
+    "sl": null,
+    "universe_size": 5,
+    "oos_trades": 48,
+    "oos_win_rate": 35.0,
+    "oos_pf": 1.72,
+    "oos_ret_pct": 12.0,
+    "oos_dd_pct": -10.0
+   },
+   {
+    "id": "S6_bull_spread",
+    "name": "Bull call debit spread, SPY/QQQ pullbacks",
+    "mode": "paper",
+    "dte": 30,
+    "delta": 0.5,
+    "tp": 0.6,
+    "sl": 0.5,
+    "universe_size": 2,
+    "oos_trades": 123,
+    "oos_win_rate": 49.0,
+    "oos_pf": 1.24,
+    "oos_ret_pct": 21.0,
+    "oos_dd_pct": -12.0
+   }
+  ],
+  "candidates": [
+   {
+    "ticker": "PBR",
+    "price": 16.8,
+    "strike": 17.0,
+    "expiry": "2027-01-15",
+    "ask": 0.51,
+    "breakeven": 17.51,
+    "max_loss": 51.65
+   },
+   {
+    "ticker": "RDW",
+    "price": 7.1,
+    "strike": 8.0,
+    "expiry": "2027-01-15",
+    "ask": 0.45,
+    "breakeven": 8.45,
+    "max_loss": 45.65
+   },
+   {
+    "ticker": "BW",
+    "price": 5.3,
+    "strike": 6.0,
+    "expiry": "2027-01-15",
+    "ask": 0.45,
+    "breakeven": 6.45,
+    "max_loss": 45.65
+   },
+   {
+    "ticker": "QXO",
+    "price": 12.03,
+    "strike": 13.0,
+    "expiry": "2027-01-15",
+    "ask": 0.65,
+    "breakeven": 13.65,
+    "max_loss": 65.65
+   },
+   {
+    "ticker": "NVTS",
+    "price": 8.25,
+    "strike": 10.0,
+    "expiry": "2027-01-15",
+    "ask": 0.5,
+    "breakeven": 10.5,
+    "max_loss": 50.65
+   },
+   {
+    "ticker": "NVTS",
+    "price": 8.25,
+    "strike": 9.0,
+    "expiry": "2027-01-15",
+    "ask": 0.8,
+    "breakeven": 9.8,
+    "max_loss": 80.65
+   },
+   {
+    "ticker": "RCAT",
+    "price": 2.46,
+    "strike": 3.0,
+    "expiry": "2027-01-15",
+    "ask": 0.23,
+    "breakeven": 3.23,
+    "max_loss": 23.65
+   },
+   {
+    "ticker": "KLAR",
+    "price": 14.75,
+    "strike": 15.0,
+    "expiry": "2026-12-18",
+    "ask": 0.55,
+    "breakeven": 15.55,
+    "max_loss": 55.650000000000006
+   }
+  ],
+  "positions": [
+   {
+    "ticker": "BW",
+    "scenario": "Cheap calls, $1-20 stocks",
+    "contract": "long 6C 2027-01-15",
+    "qty": 4.0,
+    "entry_date": "2026-12-02",
+    "entry_debit": 0.45,
+    "max_loss": 182.6,
+    "mark_value": 182.6,
+    "pnl": 0.0,
+    "days_held": 0.0,
+    "mark_date": "2026-12-02"
+   },
+   {
+    "ticker": "QXO",
+    "scenario": "Cheap calls, $1-20 stocks",
+    "contract": "long 13C 2027-01-15",
+    "qty": 3.0,
+    "entry_date": "2026-12-02",
+    "entry_debit": 0.65,
+    "max_loss": 196.95,
+    "mark_value": 196.95,
+    "pnl": 0.0,
+    "days_held": 0.0,
+    "mark_date": "2026-12-02"
+   },
+   {
+    "ticker": "NCLH",
+    "scenario": "Cheap calls, $1-20 stocks",
+    "contract": "long 20C 2027-01-15",
+    "qty": 2.0,
+    "entry_date": "2026-12-02",
+    "entry_debit": 0.87,
+    "max_loss": 175.3,
+    "mark_value": 175.3,
+    "pnl": 0.0,
+    "days_held": 0.0,
+    "mark_date": "2026-12-02"
+   },
+   {
+    "ticker": "LAES",
+    "scenario": "Cheap calls, $1-20 stocks",
+    "contract": "long 4C 2027-01-15",
+    "qty": 5.0,
+    "entry_date": "2026-12-02",
+    "entry_debit": 0.38,
+    "max_loss": 193.25,
+    "mark_value": 193.25,
+    "pnl": 0.0,
+    "days_held": 0.0,
+    "mark_date": "2026-12-02"
+   },
+   {
+    "ticker": "PTON",
+    "scenario": "Cheap calls, $1-20 stocks",
+    "contract": "long 6C 2027-01-15",
+    "qty": 5.0,
+    "entry_date": "2026-12-02",
+    "entry_debit": 0.35,
+    "max_loss": 178.25,
+    "mark_value": 178.25,
+    "pnl": 0.0,
+    "days_held": 0.0,
+    "mark_date": "2026-12-02"
+   }
+  ],
+  "closed": [],
+  "history": [
+   [
+    "2026-12-02T09:30:00-05:00",
+    10000.0
+   ],
+   [
+    "2026-12-02T16:00:00-05:00",
+    10000.0
+   ]
+  ],
+  "note": "Backtest numbers use simulated (Black-Scholes) option prices, not real fills. Max loss on a long call is the premium paid."
+ }
 }
