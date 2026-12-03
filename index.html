@@ -4,35 +4,28 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#07021a">
+<meta name="theme-color" content="#0d1117">
 <title>Paper Trading Tracker (no real money)</title>
-<link rel="icon" href="logo-mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="geo" aria-hidden="true"></div>
-<div class="glow" aria-hidden="true"></div>
-<div class="warn" role="note">PAPER TRADING ONLY &middot; simulated trades &middot; no real money</div>
-<div class="wrap">
-  <header>
-    <div class="brand">
-      <div class="logo"><img src="logo-mark.svg" alt="" width="46" height="46"></div>
-      <div><h1>Paper Trading Tracker</h1><p class="tag">paper desk &middot; crypto &middot; stonks &middot; options</p></div>
-    </div>
-    <p class="stamp" id="stamp">Loading&hellip;</p>
-  </header>
-  <nav class="tabs" role="tablist" aria-label="Markets">
-    <a href="#crypto" id="tab-crypto" role="tab">Crypto <i id="n-crypto"></i></a>
-    <a href="#stonks" id="tab-stonks" role="tab">Stonks <i id="n-stonks"></i></a>
-    <a href="#options" id="tab-options" role="tab">Options <i id="n-options"></i></a>
-  </nav>
-  <main>
-    <section id="view-crypto" class="view" role="tabpanel"></section>
-    <section id="view-stonks" class="view" role="tabpanel" hidden></section>
-    <section id="view-options" class="view" role="tabpanel" hidden></section>
-  </main>
-  <footer>Simulated results using public prices. Fills, fees and slippage are modeled. Past or simulated performance does not predict real results. Not financial advice. Times are Arizona time (MST, UTC-7).</footer>
-</div>
+<div class="banner" role="note"><strong>PAPER TRADING ONLY</strong> &middot; simulated trades, no real money, not financial advice</div>
+<header class="top">
+  <h1>Paper Trading Tracker</h1>
+  <p class="sub">Open positions and strategy results for every paper test. Switch between crypto, stocks and options.</p>
+  <p class="stamp" id="stamp">Loading&hellip;</p>
+</header>
+<nav class="tabs" role="tablist" aria-label="Markets">
+  <a href="#crypto" id="tab-crypto" role="tab">Crypto <i id="n-crypto"></i></a>
+  <a href="#stonks" id="tab-stonks" role="tab">Stonks <i id="n-stonks"></i></a>
+  <a href="#options" id="tab-options" role="tab">Options <i id="n-options"></i></a>
+</nav>
+<main>
+  <section id="view-crypto" class="view" role="tabpanel"></section>
+  <section id="view-stonks" class="view" role="tabpanel" hidden></section>
+  <section id="view-options" class="view" role="tabpanel" hidden></section>
+</main>
+<footer>Simulated results using public prices. Fills, fees and slippage are modeled. Past or simulated performance does not predict real results. Not financial advice. Times are Arizona time (MST, UTC-7).</footer>
 <script src="app.js"></script>
 </body>
 </html>

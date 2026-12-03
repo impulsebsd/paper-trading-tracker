@@ -20,13 +20,14 @@ function reason(r){return r?String(r).replace(/_/g," "):"\u2013";}
 function statusLabel(t){return t.status==="running"?"Running":t.status==="finished"?"Finished":"Not started yet";}
 function metric(l,v,c){return '<div class="metric"><div class="l">'+l+'</div><div class="v '+(c||"")+'">'+v+'</div></div>';}
 function chart(h){
-  if(!h||h.length<2)return '<div class="empty">The equity chart appears once there is more than one data point.</div>';
-  var id="g"+(++UID),W=600,H=150,p=6,xs=h.map(function(r){return new Date(r[0]).getTime()}),ys=h.map(function(r){return r[1]});
+  if(!h||h.length<2)return '<div class="empty">Equity chart appears once there is more than one data point.</div>';
+  var W=600,H=90,p=4,xs=h.map(function(r){return new Date(r[0]).getTime()}),ys=h.map(function(r){return r[1]});
   var x0=Math.min.apply(null,xs),x1=Math.max.apply(null,xs),y0=Math.min.apply(null,ys),y1=Math.max.apply(null,ys);
   if(y1-y0<1e-9){y0-=1;y1+=1;} if(x1===x0)x1=x0+1;
-  var P=h.map(function(r,i){return [p+(xs[i]-x0)/(x1-x0)*(W-2*p),H-p-(ys[i]-y0)/(y1-y0)*(H-2*p)];});
-  var pts=P.map(function(a){return a[0].toFixed(1)+","+a[1].toFixed(1)}).join(" ");var last=P[P.length-1];
-  return '<svg class="chart" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" role="img" aria-label="Equity over time"><defs><linearGradient id="'+id+'" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34f5ff" stop-opacity=".35"/><stop offset="1" stop-color="#34f5ff" stop-opacity="0"/></linearGradient></defs><polygon points="'+P[0][0].toFixed(1)+','+H+' '+pts+' '+last[0].toFixed(1)+','+H+'" fill="url(#'+id+')"/><polyline fill="none" stroke="#34f5ff" stroke-width="2.4" vector-effect="non-scaling-stroke" stroke-linejoin="round" points="'+pts+'"/><circle cx="'+last[0].toFixed(1)+'" cy="'+last[1].toFixed(1)+'" r="4" fill="#34f5ff"/></svg>'+
+  var pts=h.map(function(r,i){return (p+(xs[i]-x0)/(x1-x0)*(W-2*p)).toFixed(1)+","+(H-p-(ys[i]-y0)/(y1-y0)*(H-2*p)).toFixed(1)}).join(" ");
+  var up=ys[ys.length-1]>=ys[0];var col=up?"#3fb950":"#f85149";
+  var base=h[0][1];var by=(H-p-(base-y0)/(y1-y0)*(H-2*p)).toFixed(1);
+  return '<svg class="chart" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" role="img" aria-label="Equity over time"><line x1="0" x2="'+W+'" y1="'+by+'" y2="'+by+'" stroke="#2a323d" stroke-dasharray="4 4"/><polyline fill="none" stroke="'+col+'" stroke-width="2" vector-effect="non-scaling-stroke" points="'+pts+'"/></svg>'+
    '<div class="axis"><span>'+esc(when(h[0][0]))+'</span><span>low '+usd(y0,0)+' &middot; high '+usd(y1,0)+'</span><span>'+esc(when(h[h.length-1][0]))+'</span></div>';
 }
 function posTable(ps,showTest){
