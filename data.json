@@ -1,16 +1,16 @@
 {
  "schema": 1,
- "generated_at": "2026-12-02T16:20:12-07:00",
+ "generated_at": "2026-12-02T21:14:16-07:00",
  "timezone": "America/Phoenix",
  "paper_only": true,
  "summary": {
-  "tests_total": 8,
+  "tests_total": 9,
   "tests_running": 8,
-  "tests_finished": 0,
-  "open_positions": 2,
-  "paper_start": 33000.0,
-  "paper_equity": 32966.75,
-  "paper_pnl": -33.25
+  "tests_finished": 1,
+  "open_positions": 0,
+  "paper_start": 41000.0,
+  "paper_equity": 40958.74,
+  "paper_pnl": -41.26
  },
  "tests": [
   {
@@ -78,38 +78,38 @@
    "watch": [
     {
      "coin": "ETH",
-     "price": 1656.16,
-     "daily_ema50": 2001.507001,
+     "price": 1661.34,
+     "daily_ema50": 1987.521628,
      "above_daily_ema50": false,
      "regime": "trend watch",
-     "adx4h": 13.5
+     "adx4h": 14.0
     },
     {
      "coin": "SOL",
-     "price": 71.28,
-     "daily_ema50": 84.097376,
+     "price": 71.2,
+     "daily_ema50": 83.562969,
      "above_daily_ema50": false,
-     "regime": null,
-     "adx4h": 10.3
+     "regime": "trend watch",
+     "adx4h": 11.7
     },
     {
      "coin": "XRP",
-     "price": 0.9327,
-     "daily_ema50": 1.098016,
+     "price": 0.9298,
+     "daily_ema50": 1.091274,
      "above_daily_ema50": false,
      "regime": null,
-     "adx4h": 11.1
+     "adx4h": 11.9
     },
     {
      "coin": "HYPE",
-     "price": 65.49,
-     "daily_ema50": 72.241063,
+     "price": 64.62,
+     "daily_ema50": 71.925335,
      "above_daily_ema50": false,
-     "regime": null,
-     "adx4h": 14.5
+     "regime": "trend watch",
+     "adx4h": 14.2
     }
    ],
-   "last_run": "2026-12-02T16:00:57-07:00",
+   "last_run": "2026-12-02T21:00:56-07:00",
    "history": [
     [
      "2026-12-01T20:53:02-07:00",
@@ -182,38 +182,38 @@
    "watch": [
     {
      "coin": "ETH",
-     "price": 1656.16,
-     "daily_ema50": 2001.507001,
+     "price": 1661.34,
+     "daily_ema50": 1987.521628,
      "above_daily_ema50": false,
      "regime": "no chop zone",
-     "adx4h": 13.5
+     "adx4h": 14.0
     },
     {
      "coin": "SOL",
-     "price": 71.28,
-     "daily_ema50": 84.097376,
+     "price": 71.2,
+     "daily_ema50": 83.562969,
      "above_daily_ema50": false,
-     "regime": null,
-     "adx4h": 10.3
+     "regime": "no chop zone",
+     "adx4h": 11.7
     },
     {
      "coin": "XRP",
-     "price": 0.9327,
-     "daily_ema50": 1.098016,
+     "price": 0.9298,
+     "daily_ema50": 1.091274,
      "above_daily_ema50": false,
      "regime": null,
-     "adx4h": 11.1
+     "adx4h": 11.9
     },
     {
      "coin": "HYPE",
-     "price": 65.49,
-     "daily_ema50": 72.241063,
+     "price": 64.62,
+     "daily_ema50": 71.925335,
      "above_daily_ema50": false,
      "regime": "no chop zone",
-     "adx4h": 14.5
+     "adx4h": 14.2
     }
    ],
-   "last_run": "2026-12-02T16:00:57-07:00",
+   "last_run": "2026-12-02T21:00:55-07:00",
    "history": [
     [
      "2026-12-01T20:53:04-07:00",
@@ -284,38 +284,38 @@
    "watch": [
     {
      "coin": "ETH",
-     "price": 1656.16,
-     "daily_ema50": 2001.507001,
+     "price": 1661.34,
+     "daily_ema50": 1987.521628,
      "above_daily_ema50": false,
      "regime": "trend watch",
-     "adx4h": 13.5
+     "adx4h": 14.0
     },
     {
      "coin": "SOL",
-     "price": 71.28,
-     "daily_ema50": 84.097376,
+     "price": 71.2,
+     "daily_ema50": 83.562969,
      "above_daily_ema50": false,
-     "regime": null,
-     "adx4h": 10.3
+     "regime": "trend watch",
+     "adx4h": 11.7
     },
     {
      "coin": "XRP",
-     "price": 0.9327,
-     "daily_ema50": 1.098016,
+     "price": 0.9298,
+     "daily_ema50": 1.091274,
      "above_daily_ema50": false,
      "regime": null,
-     "adx4h": 11.1
+     "adx4h": 11.9
     },
     {
      "coin": "HYPE",
-     "price": 65.49,
-     "daily_ema50": 72.241063,
+     "price": 64.62,
+     "daily_ema50": 71.925335,
      "above_daily_ema50": false,
-     "regime": null,
-     "adx4h": 14.5
+     "regime": "trend watch",
+     "adx4h": 14.2
     }
    ],
-   "last_run": "2026-12-02T16:00:57-07:00",
+   "last_run": "2026-12-02T21:00:57-07:00",
    "history": [
     [
      "2026-12-02T07:11:34-07:00",
@@ -386,38 +386,38 @@
    "watch": [
     {
      "coin": "ETH",
-     "price": 1656.16,
-     "daily_ema50": 2001.507001,
+     "price": 1661.34,
+     "daily_ema50": 1987.521628,
      "above_daily_ema50": false,
      "regime": "trend watch",
-     "adx4h": 13.5
+     "adx4h": 14.0
     },
     {
      "coin": "SOL",
-     "price": 71.28,
-     "daily_ema50": 84.097376,
+     "price": 71.2,
+     "daily_ema50": 83.562969,
      "above_daily_ema50": false,
-     "regime": null,
-     "adx4h": 10.3
+     "regime": "trend watch",
+     "adx4h": 11.7
     },
     {
      "coin": "XRP",
-     "price": 0.9327,
-     "daily_ema50": 1.098016,
+     "price": 0.9298,
+     "daily_ema50": 1.091274,
      "above_daily_ema50": false,
      "regime": null,
-     "adx4h": 11.1
+     "adx4h": 11.9
     },
     {
      "coin": "HYPE",
-     "price": 65.49,
-     "daily_ema50": 72.241063,
+     "price": 64.62,
+     "daily_ema50": 71.925335,
      "above_daily_ema50": false,
-     "regime": null,
-     "adx4h": 14.5
+     "regime": "trend watch",
+     "adx4h": 14.2
     }
    ],
-   "last_run": "2026-12-02T16:00:58-07:00",
+   "last_run": "2026-12-02T21:00:55-07:00",
    "history": [
     [
      "2026-12-02T07:11:35-07:00",
@@ -488,38 +488,38 @@
    "watch": [
     {
      "coin": "ETH",
-     "price": 1656.16,
-     "daily_ema50": 2001.507001,
+     "price": 1661.34,
+     "daily_ema50": 1987.521628,
      "above_daily_ema50": false,
      "regime": "trend watch",
-     "adx4h": 13.5
+     "adx4h": 14.0
     },
     {
      "coin": "SOL",
-     "price": 71.28,
-     "daily_ema50": 84.097376,
+     "price": 71.2,
+     "daily_ema50": 83.562969,
      "above_daily_ema50": false,
-     "regime": null,
-     "adx4h": 10.3
+     "regime": "trend watch",
+     "adx4h": 11.7
     },
     {
      "coin": "XRP",
-     "price": 0.9327,
-     "daily_ema50": 1.098016,
+     "price": 0.9298,
+     "daily_ema50": 1.091274,
      "above_daily_ema50": false,
      "regime": null,
-     "adx4h": 11.1
+     "adx4h": 11.9
     },
     {
      "coin": "HYPE",
-     "price": 65.49,
-     "daily_ema50": 72.241063,
+     "price": 64.62,
+     "daily_ema50": 71.925335,
      "above_daily_ema50": false,
-     "regime": null,
-     "adx4h": 14.5
+     "regime": "trend watch",
+     "adx4h": 14.2
     }
    ],
-   "last_run": "2026-12-02T16:00:57-07:00",
+   "last_run": "2026-12-02T21:00:56-07:00",
    "history": [
     [
      "2026-12-02T07:11:36-07:00",
@@ -588,26 +588,26 @@
     "Window: ended Dec 2 at 8 PM Arizona time; any open position is marked out at the market."
    ],
    "kind": "spot",
-   "status": "running",
+   "status": "finished",
    "start_time": "2026-11-25T12:20:00-07:00",
    "end_time": "2026-12-02T20:00:00-07:00",
    "start_balance": 5000.0,
-   "equity": 4966.75,
-   "pnl": -33.25,
-   "pnl_pct": -0.67,
-   "realized": -16.92,
-   "unrealized": -16.35,
-   "fees": 45.82,
+   "equity": 4958.74,
+   "pnl": -41.26,
+   "pnl_pct": -0.83,
+   "realized": -41.28,
+   "unrealized": 0,
+   "fees": 54.17,
    "funding": null,
-   "closed_trades": 9,
+   "closed_trades": 11,
    "wins": 5,
-   "win_rate": 55.6,
+   "win_rate": 45.5,
    "accounts": [
     {
      "coin": "ZEC",
      "start": 1000.0,
-     "equity": 993.04,
-     "pnl": -6.96,
+     "equity": 989.7,
+     "pnl": -10.3,
      "note": null
     },
     {
@@ -627,8 +627,8 @@
     {
      "coin": "AAVE",
      "start": 1000.0,
-     "equity": 991.57,
-     "pnl": -8.43,
+     "equity": 986.9,
+     "pnl": -13.1,
      "note": null
     },
     {
@@ -639,39 +639,34 @@
      "note": null
     }
    ],
-   "positions": [
+   "positions": [],
+   "closed": [
     {
      "account": "ZEC",
      "coin": "ZEC",
      "side": "long",
      "entry": 783.44,
-     "last": 773.06,
-     "stop": 759.157,
-     "target": 807.723,
-     "size_units": 0.553154,
-     "notional": 435.541,
-     "risk_usd": 20.0193,
-     "unrealized": -7.92,
+     "exit": 777.96126,
      "entry_time": "2026-12-02T08:48:03-07:00",
-     "kind": "reclaim"
+     "exit_time": "2026-12-02T20:03:36-07:00",
+     "size": 0.553154,
+     "pnl": -11.26,
+     "reason": "test_end",
+     "r": null
     },
     {
      "account": "AAVE",
      "coin": "AAVE",
      "side": "long",
      "entry": 96.1164,
-     "last": 94.98,
-     "stop": 93.7336,
-     "target": 98.5193,
-     "size_units": 5.2064,
-     "notional": 502.935,
-     "risk_usd": 20.0,
-     "unrealized": -8.43,
+     "exit": 95.42448,
      "entry_time": "2026-12-01T16:10:59-07:00",
-     "kind": "reclaim"
-    }
-   ],
-   "closed": [
+     "exit_time": "2026-12-02T20:03:36-07:00",
+     "size": 5.2064,
+     "pnl": -13.1,
+     "reason": "test_end",
+     "r": null
+    },
     {
      "account": "NEAR",
      "coin": "NEAR",
@@ -967,6 +962,14 @@
     [
      "2026-12-02T16:20:12-07:00",
      4966.75
+    ],
+    [
+     "2026-12-02T16:22:55-07:00",
+     4960.33
+    ],
+    [
+     "2026-12-02T21:14:11-07:00",
+     4958.74
     ]
    ]
   },
@@ -1025,9 +1028,9 @@
    "watch": [
     {
      "coin": "BTC",
-     "price": 59626.54,
+     "price": 58856.59,
      "daily_ema50": null,
-     "sma200": 71378.95,
+     "sma200": 71282.7,
      "regime": "BTC below 200-day: all cash",
      "above_daily_ema50": false,
      "adx4h": null
@@ -1037,6 +1040,112 @@
     [
      "2026-12-02T07:13:27-07:00",
      3000.0
+    ]
+   ]
+  },
+  {
+   "id": "structure-trend-1",
+   "name": "Structure Trend 1: 8-coin daily breakout",
+   "group": "Spot tests",
+   "short": "Daily structure breakout, maker retest entries, 4x ATR trail, 8 spot coins at $1,000 each",
+   "rules": [
+    "Idea: a slow daily 'chart structure' breakout trend follower on 8 spot coins (ZEC, NEAR, SUI, AAVE, VVV, BTC, ETH, SOL), $1,000 per coin, long only, no leverage. Paper only.",
+    "Decides once a day at the 5 PM Arizona daily close. A coin qualifies only if it closes above a rising 100-day average, has made a higher swing low, moves at least 3% a day on average, and Bitcoin is above its own 100-day average.",
+    "Entry: a daily close above the highest close of the prior 40 days. The buy is a resting maker limit at the old high (a retest), valid 3 days, and fills only if price trades through it.",
+    "Exit: no profit target. A trailing stop starts 4x the daily average range below entry and ratchets up; a daily close under the 100-day average also exits. Stops are checked every minute.",
+    "Risk: 3% of the account per trade, 5-day cooldown after a stop, 30-day pause if an account falls 20% below its peak. Costs: 0.5% maker, 0.9% taker + 0.1% slippage.",
+    "Backtest (2022 to now): about +15% with a 6% worst drop, but it trails buy-and-hold; long flat stretches are normal. Runs Dec 2, 2026 to Mar 3, 2027."
+   ],
+   "kind": "spot",
+   "status": "running",
+   "start_time": "2026-12-02T21:13:06-07:00",
+   "end_time": "2027-03-03T20:00:00-07:00",
+   "start_balance": 8000.0,
+   "equity": 8000.0,
+   "pnl": 0.0,
+   "pnl_pct": 0.0,
+   "realized": 0,
+   "unrealized": 0,
+   "fees": 0.0,
+   "funding": null,
+   "closed_trades": 0,
+   "wins": 0,
+   "win_rate": null,
+   "accounts": [
+    {
+     "coin": "ZEC",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "NEAR",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "SUI",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "AAVE",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "VVV",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "BTC",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "ETH",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    },
+    {
+     "coin": "SOL",
+     "start": 1000.0,
+     "equity": 1000.0,
+     "pnl": 0.0,
+     "note": null
+    }
+   ],
+   "positions": [],
+   "closed": [],
+   "watch": [
+    {
+     "coin": "BTC",
+     "price": 58856.59,
+     "daily_ema50": null,
+     "sma200": null,
+     "regime": "BTC below 100-day EMA: no new entries",
+     "above_daily_ema50": false,
+     "adx4h": null
+    }
+   ],
+   "history": [
+    [
+     "2026-12-02T21:13:11-07:00",
+     8000.0
     ]
    ]
   }
@@ -1061,11 +1170,12 @@
    {
     "id": "v1",
     "name": "v1 Long-only breakout",
+    "short": "Long-only 5-minute breakout, 10 liquid US names, $25,000 paper, flat by the close. Runs Dec 2, 2026 to Jan 29, 2027.",
     "rules": [
-     "5-minute breakout above the prior 30-bar high, long only, 10:00-15:00 ET.",
+     "5-minute breakout above the prior 30-bar high, long only, 10:00-15:00 ET, 10 liquid US names.",
      "Needs yesterday's close above its 50-day average and SPY's intraday trend not down.",
-     "Stop 3x ATR, then a 5x ATR trailing stop. Flat by the bell, no overnight.",
-     "Risk 1% per trade, max 4 positions."
+     "Stop 3x ATR, then a 5x ATR trailing stop. Flat by the bell, no overnight holds.",
+     "Risk 1% per trade, max 4 positions. $25,000 paper account, runs through Jan 29, 2027. Results post after the close (about 2:15 PM Arizona time)."
     ],
     "start": 25000.0,
     "equity": 24859.53,
@@ -1136,11 +1246,12 @@
    {
     "id": "v2",
     "name": "v2 Long + short, SPY VWAP regime",
+    "short": "v1 breakout plus a SPY-vs-VWAP regime filter with mirrored shorts. $25,000 paper, runs to Jan 29, 2027.",
     "rules": [
-     "Same breakout core as v1, plus mirrored shorts on breakdowns.",
+     "Same 5-minute breakout core as v1, plus mirrored shorts on breakdowns.",
      "Longs only when SPY is above its session VWAP; shorts only when below.",
-     "3.5 bps slippage per side modeled, 1% risk, 4% open-risk cap.",
-     "Walk-forward test: +6.8% (max DD -3.2%); most of that came from shorts in a falling market."
+     "3.5 bps slippage per side modeled, 1% risk, 4% open-risk cap, max 4 positions.",
+     "Walk-forward test: +6.8% (max drawdown -3.2%); most of that came from shorts in a falling market. $25,000 paper, through Jan 29, 2027. Results post after the close (about 2:15 PM Arizona time)."
     ],
     "start": 25000.0,
     "equity": 24653.77,
@@ -1507,6 +1618,29 @@
     10000.0
    ]
   ],
-  "note": "Backtest numbers use simulated (Black-Scholes) option prices, not real fills. Max loss on a long call is the premium paid."
+  "rules": [
+   "Long calls and call debit spreads only, so the most you can lose on any trade is the premium paid.",
+   "Setups: discount calls (quality names trading 25% or more below their 52-week high, with the long-term trend intact); RSI(2) oversold calls; and SPY/QQQ bull call debit spreads.",
+   "$10,000 paper account, 2% risk per trade, whole contracts, buy at the ask and mark at the bid.",
+   "Updates weekdays after the close (about 2:15 PM Arizona time)."
+  ],
+  "setups": [
+   {
+    "id": "discount",
+    "name": "Discount calls",
+    "detail": "Calls on liquid quality names trading 25% or more below their 52-week high, with the long-term trend intact."
+   },
+   {
+    "id": "rsi2",
+    "name": "RSI(2) oversold calls",
+    "detail": "Long calls on an RSI(2) oversold setup."
+   },
+   {
+    "id": "spreads",
+    "name": "SPY/QQQ bull call spreads",
+    "detail": "Debit call spreads on SPY or QQQ. Max loss is the net premium paid."
+   }
+  ],
+  "note": "Backtest numbers use simulated (Black-Scholes) option prices, not real fills. Max loss on a long call or a call debit spread is the premium paid."
  }
 }
