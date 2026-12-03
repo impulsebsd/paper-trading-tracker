@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T14:03:02-07:00",
+ "generated_at": "2026-12-03T14:35:10-07:00",
  "timezone": "America/Phoenix",
  "paper_only": true,
  "summary": {
@@ -1178,13 +1178,13 @@
      "Risk 1% per trade, max 4 positions. $25,000 paper account, runs through Jan 29, 2027. Results post after the close (about 2:15 PM Arizona time)."
     ],
     "start": 25000.0,
-    "equity": 24859.53,
-    "pnl": -140.47,
-    "pnl_pct": -0.56,
-    "trades": 3,
+    "equity": 24631.48,
+    "pnl": -368.52,
+    "pnl_pct": -1.47,
+    "trades": 5,
     "win_rate": 0.0,
     "profit_factor": 0.0,
-    "max_dd_pct": -0.56,
+    "max_dd_pct": -1.47,
     "history": [
      [
       "2026-12-02T07:30:00-07:00",
@@ -1201,9 +1201,41 @@
      [
       "2026-12-02T13:55:00-07:00",
       24859.53
+     ],
+     [
+      "2026-12-03T11:40:00-07:00",
+      24759.47
+     ],
+     [
+      "2026-12-03T12:25:00-07:00",
+      24631.48
      ]
     ],
     "closed": [
+     {
+      "coin": "TSLA",
+      "side": "long",
+      "entry": 430.1645,
+      "exit": 425.6062,
+      "shares": 28.0,
+      "pnl": -127.99,
+      "r": -0.932,
+      "reason": "stop",
+      "entry_time": "2026-12-03T09:50:00-07:00",
+      "exit_time": "2026-12-03T12:25:00-07:00"
+     },
+     {
+      "coin": "AMZN",
+      "side": "long",
+      "entry": 260.6691,
+      "exit": 258.548,
+      "shares": 47.0,
+      "pnl": -100.06,
+      "r": -1.0,
+      "reason": "stop",
+      "entry_time": "2026-12-03T10:25:00-07:00",
+      "exit_time": "2026-12-03T11:40:00-07:00"
+     },
      {
       "coin": "TSLA",
       "side": "long",
@@ -1254,13 +1286,13 @@
      "Walk-forward test: +6.8% (max drawdown -3.2%); most of that came from shorts in a falling market. $25,000 paper, through Jan 29, 2027. Results post after the close (about 2:15 PM Arizona time)."
     ],
     "start": 25000.0,
-    "equity": 24653.77,
-    "pnl": -346.23,
-    "pnl_pct": -1.38,
-    "trades": 6,
+    "equity": 24418.49,
+    "pnl": -581.51,
+    "pnl_pct": -2.33,
+    "trades": 8,
     "win_rate": 0.0,
     "profit_factor": 0.0,
-    "max_dd_pct": -1.38,
+    "max_dd_pct": -2.33,
     "history": [
      [
       "2026-12-02T07:30:00-07:00",
@@ -1289,9 +1321,41 @@
      [
       "2026-12-02T13:55:00-07:00",
       24653.77
+     ],
+     [
+      "2026-12-03T11:40:00-07:00",
+      24551.28
+     ],
+     [
+      "2026-12-03T12:25:00-07:00",
+      24418.49
      ]
     ],
     "closed": [
+     {
+      "coin": "TSLA",
+      "side": "long",
+      "entry": 430.2505,
+      "exit": 425.5211,
+      "shares": 28.0,
+      "pnl": -132.79,
+      "r": -0.923,
+      "reason": "stop",
+      "entry_time": "2026-12-03T09:50:00-07:00",
+      "exit_time": "2026-12-03T12:25:00-07:00"
+     },
+     {
+      "coin": "AMZN",
+      "side": "long",
+      "entry": 260.7212,
+      "exit": 258.5484,
+      "shares": 47.0,
+      "pnl": -102.49,
+      "r": -0.96,
+      "reason": "stop",
+      "entry_time": "2026-12-03T10:25:00-07:00",
+      "exit_time": "2026-12-03T11:40:00-07:00"
+     },
      {
       "coin": "TSLA",
       "side": "long",
@@ -1372,8 +1436,8 @@
  "options": {
   "status": "running",
   "start_balance": 10000.0,
-  "equity": 10000.0,
-  "pnl": 0.0,
+  "equity": 9911.65,
+  "pnl": -88.35,
   "scenarios": [
    {
     "id": "S1_cheap_lowprice",
@@ -1549,10 +1613,10 @@
     "entry_date": "2026-12-02",
     "entry_debit": 0.45,
     "max_loss": 182.6,
-    "mark_value": 182.6,
-    "pnl": 0.0,
-    "days_held": 0.0,
-    "mark_date": "2026-12-02"
+    "mark_value": 100.0,
+    "pnl": -82.6,
+    "days_held": 1.0,
+    "mark_date": "2026-12-03"
    },
    {
     "ticker": "QXO",
@@ -1562,10 +1626,10 @@
     "entry_date": "2026-12-02",
     "entry_debit": 0.65,
     "max_loss": 196.95,
-    "mark_value": 196.95,
-    "pnl": 0.0,
-    "days_held": 0.0,
-    "mark_date": "2026-12-02"
+    "mark_value": 210.0,
+    "pnl": 13.05,
+    "days_held": 1.0,
+    "mark_date": "2026-12-03"
    },
    {
     "ticker": "NCLH",
@@ -1575,10 +1639,10 @@
     "entry_date": "2026-12-02",
     "entry_debit": 0.87,
     "max_loss": 175.3,
-    "mark_value": 175.3,
-    "pnl": 0.0,
-    "days_held": 0.0,
-    "mark_date": "2026-12-02"
+    "mark_value": 158.0,
+    "pnl": -17.3,
+    "days_held": 1.0,
+    "mark_date": "2026-12-03"
    },
    {
     "ticker": "LAES",
@@ -1588,10 +1652,10 @@
     "entry_date": "2026-12-02",
     "entry_debit": 0.38,
     "max_loss": 193.25,
-    "mark_value": 193.25,
-    "pnl": 0.0,
-    "days_held": 0.0,
-    "mark_date": "2026-12-02"
+    "mark_value": 235.0,
+    "pnl": 41.75,
+    "days_held": 1.0,
+    "mark_date": "2026-12-03"
    },
    {
     "ticker": "PTON",
@@ -1601,10 +1665,88 @@
     "entry_date": "2026-12-02",
     "entry_debit": 0.35,
     "max_loss": 178.25,
-    "mark_value": 178.25,
+    "mark_value": 135.0,
+    "pnl": -43.25,
+    "days_held": 1.0,
+    "mark_date": "2026-12-03"
+   },
+   {
+    "ticker": "NVDA",
+    "scenario": null,
+    "contract": "long 160C 2027-01-15",
+    "qty": 1.0,
+    "entry_date": "2026-12-03",
+    "entry_debit": 7.25,
+    "max_loss": 725.65,
+    "mark_value": 725.65,
     "pnl": 0.0,
     "days_held": 0.0,
-    "mark_date": "2026-12-02"
+    "mark_date": "2026-12-03"
+   },
+   {
+    "ticker": "GOOGL",
+    "scenario": null,
+    "contract": "long 305C 2027-01-15",
+    "qty": 1.0,
+    "entry_date": "2026-12-03",
+    "entry_debit": 8.5,
+    "max_loss": 850.65,
+    "mark_value": 850.65,
+    "pnl": 0.0,
+    "days_held": 0.0,
+    "mark_date": "2026-12-03"
+   },
+   {
+    "ticker": "NFLX",
+    "scenario": null,
+    "contract": "long 64C 2027-01-15",
+    "qty": 1.0,
+    "entry_date": "2026-12-03",
+    "entry_debit": 1.55,
+    "max_loss": 155.65,
+    "mark_value": 155.65,
+    "pnl": 0.0,
+    "days_held": 0.0,
+    "mark_date": "2026-12-03"
+   },
+   {
+    "ticker": "CRM",
+    "scenario": null,
+    "contract": "long 190C 2027-01-15",
+    "qty": 1.0,
+    "entry_date": "2026-12-03",
+    "entry_debit": 7.1,
+    "max_loss": 710.65,
+    "mark_value": 710.65,
+    "pnl": 0.0,
+    "days_held": 0.0,
+    "mark_date": "2026-12-03"
+   },
+   {
+    "ticker": "UBER",
+    "scenario": null,
+    "contract": "long 67.5C 2027-01-15",
+    "qty": 1.0,
+    "entry_date": "2026-12-03",
+    "entry_debit": 2.34,
+    "max_loss": 234.65,
+    "mark_value": 234.65,
+    "pnl": 0.0,
+    "days_held": 0.0,
+    "mark_date": "2026-12-03"
+   },
+   {
+    "ticker": "AAPL",
+    "scenario": "Oversold RSI(2) mean-reversion calls",
+    "contract": "long 350C 2026-12-31",
+    "qty": 1.0,
+    "entry_date": "2026-12-03",
+    "entry_debit": 7.65,
+    "max_loss": 765.65,
+    "mark_value": 765.65,
+    "pnl": 0.0,
+    "days_held": 0.0,
+    "mark_date": "2026-12-03"
    }
   ],
   "closed": [],
@@ -1616,6 +1758,10 @@
    [
     "2026-12-02T16:00:00-05:00",
     10000.0
+   ],
+   [
+    "2026-12-03T16:00:00-05:00",
+    9911.65
    ]
   ],
   "rules": [
