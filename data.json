@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T19:09:13-07:00",
+ "generated_at": "2026-12-04T19:19:16-07:00",
  "timezone": "America/Phoenix",
  "paper_only": true,
  "summary": {
@@ -1491,6 +1491,128 @@
       "reason": "stop",
       "entry_time": "2026-12-02T08:25:00-07:00",
       "exit_time": "2026-12-02T09:15:00-07:00"
+     }
+    ],
+    "open": []
+   },
+   {
+    "id": "blend",
+    "name": "blend paper track",
+    "short": "Auto-discovered paper stock track (paper_blend).",
+    "rules": [
+     "Paper stock track blend. Rules will be filled in when a description is added to the track folder.",
+     "Paper trading only. Positions are expected to be flat by the close. Results typically post after the close (about 2:15 PM Arizona time)."
+    ],
+    "start": 25000.0,
+    "equity": 24997.58,
+    "pnl": -2.42,
+    "pnl_pct": -0.01,
+    "trades": 6,
+    "win_rate": 0.0,
+    "profit_factor": null,
+    "max_dd_pct": 0,
+    "history": [
+     [
+      "2026-12-02T07:30:00-07:00",
+      25000.0
+     ],
+     [
+      null,
+      25000.0
+     ],
+     [
+      null,
+      25000.0
+     ],
+     [
+      null,
+      25000.0
+     ],
+     [
+      null,
+      25000.0
+     ],
+     [
+      null,
+      25000.0
+     ],
+     [
+      null,
+      25000.0
+     ]
+    ],
+    "closed": [
+     {
+      "coin": "XLB",
+      "side": "buy",
+      "entry": null,
+      "exit": null,
+      "shares": 26.0,
+      "pnl": null,
+      "r": null,
+      "reason": "startup fill from Nov 30 check (close 51.84 > SMA210 50.91), slot $1388.89",
+      "entry_time": null,
+      "exit_time": null
+     },
+     {
+      "coin": "XLP",
+      "side": "buy",
+      "entry": null,
+      "exit": null,
+      "shares": 15.0,
+      "pnl": null,
+      "r": null,
+      "reason": "startup fill from Nov 30 check (close 91.21 > SMA210 84.43), slot $1388.89",
+      "entry_time": null,
+      "exit_time": null
+     },
+     {
+      "coin": "XLY",
+      "side": "buy",
+      "entry": null,
+      "exit": null,
+      "shares": 11.0,
+      "pnl": null,
+      "r": null,
+      "reason": "startup fill from Nov 30 check (close 120.29 > SMA210 115.20), slot $1388.89",
+      "entry_time": null,
+      "exit_time": null
+     },
+     {
+      "coin": "XLV",
+      "side": "buy",
+      "entry": null,
+      "exit": null,
+      "shares": 7.0,
+      "pnl": null,
+      "r": null,
+      "reason": "startup fill from Nov 30 check (close 183.30 > SMA210 160.40), slot $1388.89",
+      "entry_time": null,
+      "exit_time": null
+     },
+     {
+      "coin": "XLE",
+      "side": "buy",
+      "entry": null,
+      "exit": null,
+      "shares": 22.0,
+      "pnl": null,
+      "r": null,
+      "reason": "startup fill from Nov 30 check (close 62.22 > SMA210 59.06), slot $1388.89",
+      "entry_time": null,
+      "exit_time": null
+     },
+     {
+      "coin": "XLF",
+      "side": "buy",
+      "entry": null,
+      "exit": null,
+      "shares": 24.0,
+      "pnl": null,
+      "r": null,
+      "reason": "startup fill from Nov 30 check (close 56.87 > SMA210 53.80), slot $1388.89",
+      "entry_time": null,
+      "exit_time": null
      }
     ],
     "open": []
