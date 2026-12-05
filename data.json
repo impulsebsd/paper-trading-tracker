@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T19:19:16-07:00",
+ "generated_at": "2026-12-04T19:24:11-07:00",
  "timezone": "America/Phoenix",
  "paper_only": true,
  "summary": {
@@ -1152,42 +1152,223 @@
  ],
  "stonks": {
   "status": "running",
-  "start": "2026-12-02",
-  "end": "2027-01-29",
+  "start": "2026-12-04",
+  "end": "2027-06-30",
+  "checkpoint": "2027-01-29",
   "universe": [
-   "SPY",
-   "QQQ",
-   "AAPL",
-   "NVDA",
-   "TSLA",
-   "AMD",
-   "META",
-   "MSFT",
-   "AMZN",
-   "GOOGL"
+   "XLK",
+   "XLF",
+   "XLE",
+   "XLV",
+   "XLY",
+   "XLP",
+   "XLI",
+   "XLU",
+   "XLB",
+   "SPY"
   ],
   "tracks": [
    {
+    "id": "v3",
+    "name": "v3 Blend",
+    "short": "50% sector-ETF 10-month trend + 50% SPY RSI(2) dip-buy. Daily swing, no day trades. $25,000 paper, Dec 4, 2026 through June 30, 2027. Progress check Jan 29, 2027.",
+    "rules": [
+     "50/50 blend of two daily swing sleeves, rebalanced monthly. Not a day trade. $25,000 paper, started Dec 4, 2026, runs through June 30, 2027. Jan 29, 2027 is a progress check, not a stop.",
+     "Sector-trend sleeve (half the account): nine SPDR sector ETFs (XLK, XLF, XLE, XLV, XLY, XLP, XLI, XLU, XLB), each a fixed 1/9 of that sleeve. Once a month, at the last trading day's close, a sector is held only if its close is above its 210-day (about 10-month) average; otherwise that slice sits in T-bills. Switches fill at the next open. No stops.",
+     "RSI(2) sleeve (the other half): buy SPY with the full sleeve when the close is above the 200-day average and 2-day RSI is under 10; sell on the first close above the 5-day average. Idle cash earns the 13-week T-bill yield.",
+     "Costs: 3 bps per side, no commission. Backtest Oct 1999 to Dec 2026: about 6.6% a year, with a 13.8% worst drop. It usually trails a plain S&P 500 fund in a long bull market; the point is smaller drawdowns."
+    ],
+    "status": "running",
+    "style": "swing",
+    "start": 25000.0,
+    "start_date": "2026-12-04",
+    "end_date": "2027-06-30",
+    "checkpoint": "2027-01-29",
+    "retired_on": null,
+    "equity": 24997.59,
+    "pnl": -2.41,
+    "pnl_pct": -0.01,
+    "trades": 0,
+    "fills": 6,
+    "win_rate": null,
+    "profit_factor": null,
+    "max_dd_pct": -0.01,
+    "history": [
+     [
+      "2026-12-04T09:30:00-07:00",
+      25000.0
+     ],
+     [
+      "2026-12-04T16:00:00-07:00",
+      24997.59
+     ]
+    ],
+    "closed": [],
+    "fills_log": [
+     {
+      "coin": "XLB",
+      "sleeve": "sector",
+      "side": "buy",
+      "shares": 26.0,
+      "price": 52.5858,
+      "notional": 1367.23,
+      "reason": "startup fill from Nov 30 check (close 51.84 > SMA210 50.91), slot $1388.89",
+      "date": "2026-12-04"
+     },
+     {
+      "coin": "XLP",
+      "sleeve": "sector",
+      "side": "buy",
+      "shares": 14.0,
+      "price": 92.6478,
+      "notional": 1297.07,
+      "reason": "startup fill from Nov 30 check (close 91.21 > SMA210 84.43), slot $1388.89",
+      "date": "2026-12-04"
+     },
+     {
+      "coin": "XLY",
+      "sleeve": "sector",
+      "side": "buy",
+      "shares": 11.0,
+      "price": 119.976,
+      "notional": 1319.74,
+      "reason": "startup fill from Nov 30 check (close 120.29 > SMA210 115.20), slot $1388.89",
+      "date": "2026-12-04"
+     },
+     {
+      "coin": "XLV",
+      "sleeve": "sector",
+      "side": "buy",
+      "shares": 7.0,
+      "price": 185.4156,
+      "notional": 1297.91,
+      "reason": "startup fill from Nov 30 check (close 183.30 > SMA210 160.40), slot $1388.89",
+      "date": "2026-12-04"
+     },
+     {
+      "coin": "XLE",
+      "sleeve": "sector",
+      "side": "buy",
+      "shares": 22.0,
+      "price": 62.9189,
+      "notional": 1384.22,
+      "reason": "startup fill from Nov 30 check (close 62.22 > SMA210 59.06), slot $1388.89",
+      "date": "2026-12-04"
+     },
+     {
+      "coin": "XLF",
+      "sleeve": "sector",
+      "side": "buy",
+      "shares": 24.0,
+      "price": 56.4569,
+      "notional": 1354.97,
+      "reason": "startup fill from Nov 30 check (close 56.87 > SMA210 53.80), slot $1388.89",
+      "date": "2026-12-04"
+     }
+    ],
+    "open": [
+     {
+      "coin": "XLF",
+      "sleeve": "sector",
+      "side": "long",
+      "shares": 24.0,
+      "entry": 56.4569,
+      "last": 56.44,
+      "value": 1354.56,
+      "pnl": -0.41
+     },
+     {
+      "coin": "XLE",
+      "sleeve": "sector",
+      "side": "long",
+      "shares": 22.0,
+      "entry": 62.9189,
+      "last": 62.9,
+      "value": 1383.8,
+      "pnl": -0.42
+     },
+     {
+      "coin": "XLV",
+      "sleeve": "sector",
+      "side": "long",
+      "shares": 7.0,
+      "entry": 185.4156,
+      "last": 185.36,
+      "value": 1297.52,
+      "pnl": -0.39
+     },
+     {
+      "coin": "XLY",
+      "sleeve": "sector",
+      "side": "long",
+      "shares": 11.0,
+      "entry": 119.976,
+      "last": 119.94,
+      "value": 1319.34,
+      "pnl": -0.4
+     },
+     {
+      "coin": "XLP",
+      "sleeve": "sector",
+      "side": "long",
+      "shares": 14.0,
+      "entry": 92.6478,
+      "last": 92.62,
+      "value": 1296.68,
+      "pnl": -0.39
+     },
+     {
+      "coin": "XLB",
+      "sleeve": "sector",
+      "side": "long",
+      "shares": 26.0,
+      "entry": 52.5858,
+      "last": 52.57,
+      "value": 1366.82,
+      "pnl": -0.41
+     }
+    ],
+    "universe": [
+     "XLK",
+     "XLF",
+     "XLE",
+     "XLV",
+     "XLY",
+     "XLP",
+     "XLI",
+     "XLU",
+     "XLB",
+     "SPY"
+    ]
+   },
+   {
     "id": "v1",
     "name": "v1 Long-only breakout",
-    "short": "Long-only 5-minute breakout, 10 liquid US names, $25,000 paper, flat by the close. Runs Dec 2, 2026 to Jan 29, 2027.",
+    "short": "Retired Dec 4, 2026. Long-only 5-minute breakout, 10 liquid US names, $25,000 paper. No edge after costs.",
     "rules": [
-     "5-minute breakout above the prior 30-bar high, long only, 10:00-15:00 ET, 10 liquid US names.",
-     "Needs yesterday's close above its 50-day average and SPY's intraday trend not down.",
-     "Stop 3x ATR, then a 5x ATR trailing stop. Flat by the bell, no overnight holds.",
-     "Risk 1% per trade, max 4 positions. $25,000 paper account, runs through Jan 29, 2027. Results post after the close (about 2:15 PM Arizona time)."
+     "Retired Dec 4, 2026 after the close. The ledger is frozen and this track is no longer run. History is kept here.",
+     "It was a 5-minute breakout above the prior 30-bar high, long only, 10:00-15:00 ET, 10 liquid US names.",
+     "Needed yesterday's close above its 50-day average and SPY's intraday trend not down. Stop 3x ATR, then a 5x ATR trailing stop. Flat by the bell, no overnight holds.",
+     "Risk 1% per trade, max 4 positions. $25,000 paper. Retired because the intraday breakout showed no edge after costs over a long history."
     ],
+    "status": "retired",
+    "style": "daytrade",
     "start": 25000.0,
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-04",
+    "checkpoint": null,
+    "retired_on": "2026-12-04",
     "equity": 24631.48,
     "pnl": -368.52,
     "pnl_pct": -1.47,
     "trades": 5,
+    "fills": 0,
     "win_rate": 0.0,
     "profit_factor": 0.0,
     "max_dd_pct": -1.47,
     "history": [
      [
-      "2026-12-02T07:30:00-07:00",
+      "2026-12-02T09:30:00-07:00",
       25000.0
      ],
      [
@@ -1273,29 +1454,38 @@
       "exit_time": "2026-12-02T11:55:00-07:00"
      }
     ],
-    "open": []
+    "fills_log": [],
+    "open": [],
+    "universe": []
    },
    {
     "id": "v2",
     "name": "v2 Long + short, SPY VWAP regime",
-    "short": "v1 breakout plus a SPY-vs-VWAP regime filter with mirrored shorts. $25,000 paper, runs to Jan 29, 2027.",
+    "short": "Retired Dec 4, 2026. v1 breakout plus a SPY-vs-VWAP regime filter with mirrored shorts. $25,000 paper. No edge after costs.",
     "rules": [
-     "Same 5-minute breakout core as v1, plus mirrored shorts on breakdowns.",
-     "Longs only when SPY is above its session VWAP; shorts only when below.",
-     "3.5 bps slippage per side modeled, 1% risk, 4% open-risk cap, max 4 positions.",
-     "Walk-forward test: +6.8% (max drawdown -3.2%); most of that came from shorts in a falling market. $25,000 paper, through Jan 29, 2027. Results post after the close (about 2:15 PM Arizona time)."
+     "Retired Dec 4, 2026 after the close. The ledger is frozen and this track is no longer run. History is kept here.",
+     "Same 5-minute breakout core as v1, plus mirrored shorts on breakdowns. Longs only when SPY is above its session VWAP; shorts only when below.",
+     "3.5 bps slippage per side modeled, 1% risk, 4% open-risk cap, max 4 positions. $25,000 paper.",
+     "Retired because the backtest edge was concentrated in shorts during a falling market and did not hold up after costs."
     ],
+    "status": "retired",
+    "style": "daytrade",
     "start": 25000.0,
+    "start_date": "2026-12-02",
+    "end_date": "2026-12-04",
+    "checkpoint": null,
+    "retired_on": "2026-12-04",
     "equity": 24427.05,
     "pnl": -572.95,
     "pnl_pct": -2.29,
     "trades": 12,
+    "fills": 0,
     "win_rate": 8.3,
     "profit_factor": 0.05,
     "max_dd_pct": -2.36,
     "history": [
      [
-      "2026-12-02T07:30:00-07:00",
+      "2026-12-02T09:30:00-07:00",
       25000.0
      ],
      [
@@ -1493,134 +1683,16 @@
       "exit_time": "2026-12-02T09:15:00-07:00"
      }
     ],
-    "open": []
-   },
-   {
-    "id": "blend",
-    "name": "blend paper track",
-    "short": "Auto-discovered paper stock track (paper_blend).",
-    "rules": [
-     "Paper stock track blend. Rules will be filled in when a description is added to the track folder.",
-     "Paper trading only. Positions are expected to be flat by the close. Results typically post after the close (about 2:15 PM Arizona time)."
-    ],
-    "start": 25000.0,
-    "equity": 24997.58,
-    "pnl": -2.42,
-    "pnl_pct": -0.01,
-    "trades": 6,
-    "win_rate": 0.0,
-    "profit_factor": null,
-    "max_dd_pct": 0,
-    "history": [
-     [
-      "2026-12-02T07:30:00-07:00",
-      25000.0
-     ],
-     [
-      null,
-      25000.0
-     ],
-     [
-      null,
-      25000.0
-     ],
-     [
-      null,
-      25000.0
-     ],
-     [
-      null,
-      25000.0
-     ],
-     [
-      null,
-      25000.0
-     ],
-     [
-      null,
-      25000.0
-     ]
-    ],
-    "closed": [
-     {
-      "coin": "XLB",
-      "side": "buy",
-      "entry": null,
-      "exit": null,
-      "shares": 26.0,
-      "pnl": null,
-      "r": null,
-      "reason": "startup fill from Nov 30 check (close 51.84 > SMA210 50.91), slot $1388.89",
-      "entry_time": null,
-      "exit_time": null
-     },
-     {
-      "coin": "XLP",
-      "side": "buy",
-      "entry": null,
-      "exit": null,
-      "shares": 15.0,
-      "pnl": null,
-      "r": null,
-      "reason": "startup fill from Nov 30 check (close 91.21 > SMA210 84.43), slot $1388.89",
-      "entry_time": null,
-      "exit_time": null
-     },
-     {
-      "coin": "XLY",
-      "side": "buy",
-      "entry": null,
-      "exit": null,
-      "shares": 11.0,
-      "pnl": null,
-      "r": null,
-      "reason": "startup fill from Nov 30 check (close 120.29 > SMA210 115.20), slot $1388.89",
-      "entry_time": null,
-      "exit_time": null
-     },
-     {
-      "coin": "XLV",
-      "side": "buy",
-      "entry": null,
-      "exit": null,
-      "shares": 7.0,
-      "pnl": null,
-      "r": null,
-      "reason": "startup fill from Nov 30 check (close 183.30 > SMA210 160.40), slot $1388.89",
-      "entry_time": null,
-      "exit_time": null
-     },
-     {
-      "coin": "XLE",
-      "side": "buy",
-      "entry": null,
-      "exit": null,
-      "shares": 22.0,
-      "pnl": null,
-      "r": null,
-      "reason": "startup fill from Nov 30 check (close 62.22 > SMA210 59.06), slot $1388.89",
-      "entry_time": null,
-      "exit_time": null
-     },
-     {
-      "coin": "XLF",
-      "side": "buy",
-      "entry": null,
-      "exit": null,
-      "shares": 24.0,
-      "pnl": null,
-      "r": null,
-      "reason": "startup fill from Nov 30 check (close 56.87 > SMA210 53.80), slot $1388.89",
-      "entry_time": null,
-      "exit_time": null
-     }
-    ],
-    "open": []
+    "fills_log": [],
+    "open": [],
+    "universe": []
    }
   ]
  },
  "options": {
-  "status": "running",
+  "status": "closing_out",
+  "manage_only": true,
+  "manage_only_since": "2026-12-04",
   "start_balance": 10000.0,
   "equity": 8904.15,
   "pnl": -1095.85,
@@ -1716,80 +1788,7 @@
     "oos_dd_pct": -12.0
    }
   ],
-  "candidates": [
-   {
-    "ticker": "PBR",
-    "price": 16.8,
-    "strike": 17.0,
-    "expiry": "2027-01-15",
-    "ask": 0.51,
-    "breakeven": 17.51,
-    "max_loss": 51.65
-   },
-   {
-    "ticker": "RDW",
-    "price": 7.1,
-    "strike": 8.0,
-    "expiry": "2027-01-15",
-    "ask": 0.45,
-    "breakeven": 8.45,
-    "max_loss": 45.65
-   },
-   {
-    "ticker": "BW",
-    "price": 5.3,
-    "strike": 6.0,
-    "expiry": "2027-01-15",
-    "ask": 0.45,
-    "breakeven": 6.45,
-    "max_loss": 45.65
-   },
-   {
-    "ticker": "QXO",
-    "price": 12.03,
-    "strike": 13.0,
-    "expiry": "2027-01-15",
-    "ask": 0.65,
-    "breakeven": 13.65,
-    "max_loss": 65.65
-   },
-   {
-    "ticker": "NVTS",
-    "price": 8.25,
-    "strike": 10.0,
-    "expiry": "2027-01-15",
-    "ask": 0.5,
-    "breakeven": 10.5,
-    "max_loss": 50.65
-   },
-   {
-    "ticker": "NVTS",
-    "price": 8.25,
-    "strike": 9.0,
-    "expiry": "2027-01-15",
-    "ask": 0.8,
-    "breakeven": 9.8,
-    "max_loss": 80.65
-   },
-   {
-    "ticker": "RCAT",
-    "price": 2.46,
-    "strike": 3.0,
-    "expiry": "2027-01-15",
-    "ask": 0.23,
-    "breakeven": 3.23,
-    "max_loss": 23.65
-   },
-   {
-    "ticker": "KLAR",
-    "price": 14.75,
-    "strike": 15.0,
-    "expiry": "2026-12-18",
-    "ask": 0.55,
-    "breakeven": 15.55,
-    "max_loss": 55.650000000000006
-   }
-  ],
+  "candidates": [],
   "positions": [
    {
     "ticker": "QXO",
@@ -1937,45 +1936,45 @@
   ],
   "history": [
    [
-    "2026-12-02T09:30:00-05:00",
+    "2026-12-02T09:30:00-07:00",
     10000.0
    ],
    [
-    "2026-12-02T16:00:00-05:00",
+    "2026-12-02T16:00:00-07:00",
     10000.0
    ],
    [
-    "2026-12-03T16:00:00-05:00",
+    "2026-12-03T16:00:00-07:00",
     9911.65
    ],
    [
-    "2026-12-04T16:00:00-05:00",
+    "2026-12-04T16:00:00-07:00",
     8904.15
    ]
   ],
   "rules": [
-   "Long calls and call debit spreads only, so the most you can lose on any trade is the premium paid.",
-   "Setups: discount calls (quality names trading 25% or more below their 52-week high, with the long-term trend intact); RSI(2) oversold calls; and SPY/QQQ bull call debit spreads.",
-   "$10,000 paper account, 2% risk per trade, whole contracts, buy at the ask and mark at the bid.",
-   "Updates weekdays after the close (about 2:15 PM Arizona time)."
+   "As of Dec 4, 2026 this track only closes out existing positions. No new entries are opened.",
+   "Existing long calls and call debit spreads stay open and are marked and exited under their original rules until they all close. Max loss on a trade is the premium paid.",
+   "Original setups (no longer taking new trades): discount calls (quality names 25% or more below their 52-week high, long-term trend intact); RSI(2) oversold calls; and SPY/QQQ bull call debit spreads.",
+   "$10,000 paper account, 2% risk per trade, whole contracts, buy at the ask and mark at the bid."
   ],
   "setups": [
    {
     "id": "discount",
     "name": "Discount calls",
-    "detail": "Calls on liquid quality names trading 25% or more below their 52-week high, with the long-term trend intact."
+    "detail": "Calls on liquid quality names trading 25% or more below their 52-week high, with the long-term trend intact. No new entries."
    },
    {
     "id": "rsi2",
     "name": "RSI(2) oversold calls",
-    "detail": "Long calls on an RSI(2) oversold setup."
+    "detail": "Long calls on an RSI(2) oversold setup. No new entries."
    },
    {
     "id": "spreads",
     "name": "SPY/QQQ bull call spreads",
-    "detail": "Debit call spreads on SPY or QQQ. Max loss is the net premium paid."
+    "detail": "Debit call spreads on SPY or QQQ. Max loss is the net premium paid. No new entries."
    }
   ],
-  "note": "Backtest numbers use simulated (Black-Scholes) option prices, not real fills. Max loss on a long call or a call debit spread is the premium paid."
+  "note": "This track only closes out existing positions; no new trades are opened. Backtest numbers use simulated (Black-Scholes) option prices, not real fills. Max loss on a long call or a call debit spread is the premium paid."
  }
 }
