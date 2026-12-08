@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T13:04:41-07:00",
+ "generated_at": "2026-12-08T14:19:16-07:00",
  "timezone": "America/Phoenix",
  "paper_only": true,
  "summary": {
@@ -78,7 +78,7 @@
    "watch": [
     {
      "coin": "ETH",
-     "price": 1434.72,
+     "price": 1433.46,
      "daily_ema50": 1888.761722,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -86,7 +86,7 @@
     },
     {
      "coin": "SOL",
-     "price": 60.15,
+     "price": 59.86,
      "daily_ema50": 79.378575,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -94,7 +94,7 @@
     },
     {
      "coin": "XRP",
-     "price": 0.7945,
+     "price": 0.7904,
      "daily_ema50": 1.033909,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -102,14 +102,14 @@
     },
     {
      "coin": "HYPE",
-     "price": 59.51,
+     "price": 59.69,
      "daily_ema50": 69.949386,
      "above_daily_ema50": false,
      "regime": null,
      "adx4h": 21.4
     }
    ],
-   "last_run": "2026-12-08T13:00:55-07:00",
+   "last_run": "2026-12-08T14:02:49-07:00",
    "history": [
     [
      "2026-12-01T20:53:02-07:00",
@@ -182,7 +182,7 @@
    "watch": [
     {
      "coin": "ETH",
-     "price": 1434.72,
+     "price": 1433.46,
      "daily_ema50": 1888.761722,
      "above_daily_ema50": false,
      "regime": "no chop zone",
@@ -190,7 +190,7 @@
     },
     {
      "coin": "SOL",
-     "price": 60.15,
+     "price": 59.86,
      "daily_ema50": 79.378575,
      "above_daily_ema50": false,
      "regime": "no chop zone",
@@ -198,7 +198,7 @@
     },
     {
      "coin": "XRP",
-     "price": 0.7945,
+     "price": 0.7904,
      "daily_ema50": 1.033909,
      "above_daily_ema50": false,
      "regime": "no chop zone",
@@ -206,14 +206,14 @@
     },
     {
      "coin": "HYPE",
-     "price": 59.51,
+     "price": 59.69,
      "daily_ema50": 69.949386,
      "above_daily_ema50": false,
      "regime": "no chop zone",
      "adx4h": 21.4
     }
    ],
-   "last_run": "2026-12-08T13:00:55-07:00",
+   "last_run": "2026-12-08T14:02:50-07:00",
    "history": [
     [
      "2026-12-01T20:53:04-07:00",
@@ -284,7 +284,7 @@
    "watch": [
     {
      "coin": "ETH",
-     "price": 1434.72,
+     "price": 1433.46,
      "daily_ema50": 1888.761722,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -292,7 +292,7 @@
     },
     {
      "coin": "SOL",
-     "price": 60.15,
+     "price": 59.86,
      "daily_ema50": 79.378575,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -300,7 +300,7 @@
     },
     {
      "coin": "XRP",
-     "price": 0.7945,
+     "price": 0.7904,
      "daily_ema50": 1.033909,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -308,14 +308,14 @@
     },
     {
      "coin": "HYPE",
-     "price": 59.51,
+     "price": 59.69,
      "daily_ema50": 69.949386,
      "above_daily_ema50": false,
      "regime": null,
      "adx4h": 21.4
     }
    ],
-   "last_run": "2026-12-08T13:00:55-07:00",
+   "last_run": "2026-12-08T14:02:49-07:00",
    "history": [
     [
      "2026-12-02T07:11:34-07:00",
@@ -386,7 +386,7 @@
    "watch": [
     {
      "coin": "ETH",
-     "price": 1434.72,
+     "price": 1433.46,
      "daily_ema50": 1888.761722,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -394,7 +394,7 @@
     },
     {
      "coin": "SOL",
-     "price": 60.15,
+     "price": 59.86,
      "daily_ema50": 79.378575,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -402,7 +402,7 @@
     },
     {
      "coin": "XRP",
-     "price": 0.7945,
+     "price": 0.7904,
      "daily_ema50": 1.033909,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -410,14 +410,14 @@
     },
     {
      "coin": "HYPE",
-     "price": 59.51,
+     "price": 59.69,
      "daily_ema50": 69.949386,
      "above_daily_ema50": false,
      "regime": null,
      "adx4h": 21.4
     }
    ],
-   "last_run": "2026-12-08T13:00:55-07:00",
+   "last_run": "2026-12-08T14:02:49-07:00",
    "history": [
     [
      "2026-12-02T07:11:35-07:00",
@@ -488,7 +488,7 @@
    "watch": [
     {
      "coin": "ETH",
-     "price": 1434.72,
+     "price": 1433.46,
      "daily_ema50": 1888.761722,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -496,7 +496,7 @@
     },
     {
      "coin": "SOL",
-     "price": 60.15,
+     "price": 59.86,
      "daily_ema50": 79.378575,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -504,7 +504,7 @@
     },
     {
      "coin": "XRP",
-     "price": 0.7945,
+     "price": 0.7904,
      "daily_ema50": 1.033909,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -512,14 +512,14 @@
     },
     {
      "coin": "HYPE",
-     "price": 59.51,
+     "price": 59.69,
      "daily_ema50": 69.949386,
      "above_daily_ema50": false,
      "regime": null,
      "adx4h": 21.4
     }
    ],
-   "last_run": "2026-12-08T13:00:55-07:00",
+   "last_run": "2026-12-08T14:02:49-07:00",
    "history": [
     [
      "2026-12-02T07:11:36-07:00",
@@ -1185,14 +1185,14 @@
     "end_date": "2027-06-30",
     "checkpoint": "2027-01-29",
     "retired_on": null,
-    "equity": 24936.83,
-    "pnl": -63.17,
-    "pnl_pct": -0.25,
+    "equity": 24920.05,
+    "pnl": -79.95,
+    "pnl_pct": -0.32,
     "trades": 0,
     "fills": 6,
     "win_rate": null,
     "profit_factor": null,
-    "max_dd_pct": -0.25,
+    "max_dd_pct": -0.32,
     "history": [
      [
       "2026-12-04T09:30:00-07:00",
@@ -1205,6 +1205,10 @@
      [
       "2026-12-07T16:00:00-07:00",
       24936.83
+     ],
+     [
+      "2026-12-08T16:00:00-07:00",
+      24920.05
      ]
     ],
     "closed": [],
@@ -1277,9 +1281,9 @@
       "side": "long",
       "shares": 24.0,
       "entry": 56.4569,
-      "last": 56.26,
-      "value": 1350.24,
-      "pnl": -4.73
+      "last": 56.37,
+      "value": 1352.88,
+      "pnl": -2.09
      },
      {
       "coin": "XLE",
@@ -1287,9 +1291,9 @@
       "side": "long",
       "shares": 22.0,
       "entry": 62.9189,
-      "last": 62.49,
-      "value": 1374.78,
-      "pnl": -9.44
+      "last": 62.66,
+      "value": 1378.52,
+      "pnl": -5.7
      },
      {
       "coin": "XLV",
@@ -1297,9 +1301,9 @@
       "side": "long",
       "shares": 7.0,
       "entry": 185.4156,
-      "last": 185.34,
-      "value": 1297.38,
-      "pnl": -0.53
+      "last": 185.1,
+      "value": 1295.7,
+      "pnl": -2.21
      },
      {
       "coin": "XLY",
@@ -1307,9 +1311,9 @@
       "side": "long",
       "shares": 11.0,
       "entry": 119.976,
-      "last": 117.33,
-      "value": 1290.63,
-      "pnl": -29.11
+      "last": 117.19,
+      "value": 1289.09,
+      "pnl": -30.65
      },
      {
       "coin": "XLP",
@@ -1317,9 +1321,9 @@
       "side": "long",
       "shares": 14.0,
       "entry": 92.6478,
-      "last": 92.45,
-      "value": 1294.3,
-      "pnl": -2.77
+      "last": 91.98,
+      "value": 1287.72,
+      "pnl": -9.35
      },
      {
       "coin": "XLB",
@@ -1327,9 +1331,9 @@
       "side": "long",
       "shares": 26.0,
       "entry": 52.5858,
-      "last": 51.72,
-      "value": 1344.72,
-      "pnl": -22.51
+      "last": 51.13,
+      "value": 1329.38,
+      "pnl": -37.85
      }
     ],
     "universe": [
@@ -1698,8 +1702,8 @@
   "manage_only": true,
   "manage_only_since": "2026-12-04",
   "start_balance": 10000.0,
-  "equity": 8954.85,
-  "pnl": -1045.15,
+  "equity": 8673.2,
+  "pnl": -1326.8,
   "scenarios": [
    {
     "id": "S1_cheap_lowprice",
@@ -1802,10 +1806,10 @@
     "entry_date": "2026-12-02",
     "entry_debit": 0.65,
     "max_loss": 196.95,
-    "mark_value": 165.0,
-    "pnl": -31.95,
-    "days_held": 3.0,
-    "mark_date": "2026-12-07"
+    "mark_value": 120.0,
+    "pnl": -76.95,
+    "days_held": 4.0,
+    "mark_date": "2026-12-08"
    },
    {
     "ticker": "NCLH",
@@ -1815,10 +1819,10 @@
     "entry_date": "2026-12-02",
     "entry_debit": 0.87,
     "max_loss": 175.3,
-    "mark_value": 84.0,
-    "pnl": -91.3,
-    "days_held": 3.0,
-    "mark_date": "2026-12-07"
+    "mark_value": 86.0,
+    "pnl": -89.3,
+    "days_held": 4.0,
+    "mark_date": "2026-12-08"
    },
    {
     "ticker": "LAES",
@@ -1828,10 +1832,10 @@
     "entry_date": "2026-12-02",
     "entry_debit": 0.38,
     "max_loss": 193.25,
-    "mark_value": 230.0,
-    "pnl": 36.75,
-    "days_held": 3.0,
-    "mark_date": "2026-12-07"
+    "mark_value": 85.0,
+    "pnl": -108.25,
+    "days_held": 4.0,
+    "mark_date": "2026-12-08"
    },
    {
     "ticker": "PTON",
@@ -1841,10 +1845,10 @@
     "entry_date": "2026-12-02",
     "entry_debit": 0.35,
     "max_loss": 178.25,
-    "mark_value": 105.0,
-    "pnl": -73.25,
-    "days_held": 3.0,
-    "mark_date": "2026-12-07"
+    "mark_value": 80.0,
+    "pnl": -98.25,
+    "days_held": 4.0,
+    "mark_date": "2026-12-08"
    },
    {
     "ticker": "GOOGL",
@@ -1854,10 +1858,10 @@
     "entry_date": "2026-12-03",
     "entry_debit": 8.5,
     "max_loss": 850.65,
-    "mark_value": 715.0,
-    "pnl": -135.65,
-    "days_held": 2.0,
-    "mark_date": "2026-12-07"
+    "mark_value": 595.0,
+    "pnl": -255.65,
+    "days_held": 3.0,
+    "mark_date": "2026-12-08"
    },
    {
     "ticker": "NFLX",
@@ -1867,10 +1871,10 @@
     "entry_date": "2026-12-03",
     "entry_debit": 1.55,
     "max_loss": 155.65,
-    "mark_value": 103.0,
-    "pnl": -52.65,
-    "days_held": 2.0,
-    "mark_date": "2026-12-07"
+    "mark_value": 124.0,
+    "pnl": -31.65,
+    "days_held": 3.0,
+    "mark_date": "2026-12-08"
    },
    {
     "ticker": "CRM",
@@ -1880,26 +1884,24 @@
     "entry_date": "2026-12-03",
     "entry_debit": 7.1,
     "max_loss": 710.65,
-    "mark_value": 600.0,
-    "pnl": -110.65,
-    "days_held": 2.0,
-    "mark_date": "2026-12-07"
-   },
+    "mark_value": 685.0,
+    "pnl": -25.65,
+    "days_held": 3.0,
+    "mark_date": "2026-12-08"
+   }
+  ],
+  "closed": [
    {
     "ticker": "UBER",
     "scenario": null,
     "contract": "long 67.5C 2027-01-15",
     "qty": 1.0,
     "entry_date": "2026-12-03",
-    "entry_debit": 2.34,
-    "max_loss": 234.65,
-    "mark_value": 165.0,
-    "pnl": -69.65,
-    "days_held": 2.0,
-    "mark_date": "2026-12-07"
-   }
-  ],
-  "closed": [
+    "exit_date": "2026-12-08",
+    "pnl": -124.3,
+    "ret_pct": -53.0,
+    "reason": "stop"
+   },
    {
     "ticker": "NVDA",
     "scenario": null,
@@ -1954,6 +1956,10 @@
    [
     "2026-12-07T16:00:00-07:00",
     8954.85
+   ],
+   [
+    "2026-12-08T16:00:00-07:00",
+    8673.2
    ]
   ],
   "rules": [
