@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T14:09:38-07:00",
+ "generated_at": "2026-12-09T14:29:40-07:00",
  "timezone": "America/Phoenix",
  "paper_only": true,
  "summary": {
@@ -1185,14 +1185,14 @@
     "end_date": "2027-06-30",
     "checkpoint": "2027-01-29",
     "retired_on": null,
-    "equity": 24920.05,
-    "pnl": -79.95,
-    "pnl_pct": -0.32,
+    "equity": 24915.53,
+    "pnl": -84.47,
+    "pnl_pct": -0.34,
     "trades": 0,
     "fills": 6,
     "win_rate": null,
     "profit_factor": null,
-    "max_dd_pct": -0.32,
+    "max_dd_pct": -0.34,
     "history": [
      [
       "2026-12-04T09:30:00-07:00",
@@ -1209,6 +1209,10 @@
      [
       "2026-12-08T16:00:00-07:00",
       24920.05
+     ],
+     [
+      "2026-12-09T16:00:00-07:00",
+      24915.53
      ]
     ],
     "closed": [],
@@ -1281,9 +1285,9 @@
       "side": "long",
       "shares": 24.0,
       "entry": 56.4569,
-      "last": 56.37,
-      "value": 1352.88,
-      "pnl": -2.09
+      "last": 56.2,
+      "value": 1348.8,
+      "pnl": -6.17
      },
      {
       "coin": "XLE",
@@ -1291,9 +1295,9 @@
       "side": "long",
       "shares": 22.0,
       "entry": 62.9189,
-      "last": 62.66,
-      "value": 1378.52,
-      "pnl": -5.7
+      "last": 62.82,
+      "value": 1382.04,
+      "pnl": -2.18
      },
      {
       "coin": "XLV",
@@ -1301,9 +1305,9 @@
       "side": "long",
       "shares": 7.0,
       "entry": 185.4156,
-      "last": 185.1,
-      "value": 1295.7,
-      "pnl": -2.21
+      "last": 183.81,
+      "value": 1286.67,
+      "pnl": -11.24
      },
      {
       "coin": "XLY",
@@ -1311,9 +1315,9 @@
       "side": "long",
       "shares": 11.0,
       "entry": 119.976,
-      "last": 117.19,
-      "value": 1289.09,
-      "pnl": -30.65
+      "last": 116.71,
+      "value": 1283.81,
+      "pnl": -35.93
      },
      {
       "coin": "XLP",
@@ -1321,9 +1325,9 @@
       "side": "long",
       "shares": 14.0,
       "entry": 92.6478,
-      "last": 91.98,
-      "value": 1287.72,
-      "pnl": -9.35
+      "last": 91.39,
+      "value": 1279.46,
+      "pnl": -17.61
      },
      {
       "coin": "XLB",
@@ -1331,9 +1335,9 @@
       "side": "long",
       "shares": 26.0,
       "entry": 52.5858,
-      "last": 51.13,
-      "value": 1329.38,
-      "pnl": -37.85
+      "last": 51.77,
+      "value": 1346.02,
+      "pnl": -21.21
      }
     ],
     "universe": [
@@ -1702,8 +1706,8 @@
   "manage_only": true,
   "manage_only_since": "2026-12-04",
   "start_balance": 10000.0,
-  "equity": 8673.2,
-  "pnl": -1326.8,
+  "equity": 8427.2,
+  "pnl": -1572.8,
   "scenarios": [
    {
     "id": "S1_cheap_lowprice",
@@ -1806,10 +1810,10 @@
     "entry_date": "2026-12-02",
     "entry_debit": 0.65,
     "max_loss": 196.95,
-    "mark_value": 120.0,
-    "pnl": -76.95,
-    "days_held": 4.0,
-    "mark_date": "2026-12-08"
+    "mark_value": 210.0,
+    "pnl": 13.05,
+    "days_held": 5.0,
+    "mark_date": "2026-12-09"
    },
    {
     "ticker": "NCLH",
@@ -1819,10 +1823,10 @@
     "entry_date": "2026-12-02",
     "entry_debit": 0.87,
     "max_loss": 175.3,
-    "mark_value": 86.0,
-    "pnl": -89.3,
-    "days_held": 4.0,
-    "mark_date": "2026-12-08"
+    "mark_value": 144.0,
+    "pnl": -31.3,
+    "days_held": 5.0,
+    "mark_date": "2026-12-09"
    },
    {
     "ticker": "LAES",
@@ -1832,10 +1836,10 @@
     "entry_date": "2026-12-02",
     "entry_debit": 0.38,
     "max_loss": 193.25,
-    "mark_value": 85.0,
-    "pnl": -108.25,
-    "days_held": 4.0,
-    "mark_date": "2026-12-08"
+    "mark_value": 80.0,
+    "pnl": -113.25,
+    "days_held": 5.0,
+    "mark_date": "2026-12-09"
    },
    {
     "ticker": "PTON",
@@ -1845,10 +1849,10 @@
     "entry_date": "2026-12-02",
     "entry_debit": 0.35,
     "max_loss": 178.25,
-    "mark_value": 80.0,
-    "pnl": -98.25,
-    "days_held": 4.0,
-    "mark_date": "2026-12-08"
+    "mark_value": 85.0,
+    "pnl": -93.25,
+    "days_held": 5.0,
+    "mark_date": "2026-12-09"
    },
    {
     "ticker": "GOOGL",
@@ -1858,10 +1862,10 @@
     "entry_date": "2026-12-03",
     "entry_debit": 8.5,
     "max_loss": 850.65,
-    "mark_value": 595.0,
-    "pnl": -255.65,
-    "days_held": 3.0,
-    "mark_date": "2026-12-08"
+    "mark_value": 520.0,
+    "pnl": -330.65,
+    "days_held": 4.0,
+    "mark_date": "2026-12-09"
    },
    {
     "ticker": "NFLX",
@@ -1871,10 +1875,10 @@
     "entry_date": "2026-12-03",
     "entry_debit": 1.55,
     "max_loss": 155.65,
-    "mark_value": 124.0,
-    "pnl": -31.65,
-    "days_held": 3.0,
-    "mark_date": "2026-12-08"
+    "mark_value": 120.0,
+    "pnl": -35.65,
+    "days_held": 4.0,
+    "mark_date": "2026-12-09"
    },
    {
     "ticker": "CRM",
@@ -1884,10 +1888,10 @@
     "entry_date": "2026-12-03",
     "entry_debit": 7.1,
     "max_loss": 710.65,
-    "mark_value": 685.0,
-    "pnl": -25.65,
-    "days_held": 3.0,
-    "mark_date": "2026-12-08"
+    "mark_value": 370.0,
+    "pnl": -340.65,
+    "days_held": 4.0,
+    "mark_date": "2026-12-09"
    }
   ],
   "closed": [
@@ -1960,6 +1964,10 @@
    [
     "2026-12-08T16:00:00-07:00",
     8673.2
+   ],
+   [
+    "2026-12-09T16:00:00-07:00",
+    8427.2
    ]
   ],
   "rules": [
