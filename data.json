@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-13T11:20:46-07:00",
+ "generated_at": "2026-12-13T12:09:05-07:00",
  "timezone": "America/Phoenix",
  "paper_only": true,
  "summary": {
@@ -78,7 +78,7 @@
    "watch": [
     {
      "coin": "ETH",
-     "price": 1477.8,
+     "price": 1476.79,
      "daily_ema50": 1810.776082,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -86,7 +86,7 @@
     },
     {
      "coin": "SOL",
-     "price": 57.86,
+     "price": 57.74,
      "daily_ema50": 75.645336,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -94,22 +94,22 @@
     },
     {
      "coin": "XRP",
-     "price": 0.7884,
+     "price": 0.7888,
      "daily_ema50": 0.989064,
      "above_daily_ema50": false,
-     "regime": "trend watch",
+     "regime": null,
      "adx4h": 15.5
     },
     {
      "coin": "HYPE",
-     "price": 61.47,
+     "price": 61.5,
      "daily_ema50": 68.249748,
      "above_daily_ema50": false,
      "regime": "trend watch",
      "adx4h": 12.6
     }
    ],
-   "last_run": "2026-12-13T11:08:33-07:00",
+   "last_run": "2026-12-13T12:05:30-07:00",
    "history": [
     [
      "2026-12-01T20:53:02-07:00",
@@ -182,7 +182,7 @@
    "watch": [
     {
      "coin": "ETH",
-     "price": 1477.8,
+     "price": 1476.79,
      "daily_ema50": 1810.776082,
      "above_daily_ema50": false,
      "regime": "no chop zone",
@@ -190,7 +190,7 @@
     },
     {
      "coin": "SOL",
-     "price": 57.86,
+     "price": 57.74,
      "daily_ema50": 75.645336,
      "above_daily_ema50": false,
      "regime": "no chop zone",
@@ -198,7 +198,7 @@
     },
     {
      "coin": "XRP",
-     "price": 0.7884,
+     "price": 0.7888,
      "daily_ema50": 0.989064,
      "above_daily_ema50": false,
      "regime": "no chop zone",
@@ -206,14 +206,14 @@
     },
     {
      "coin": "HYPE",
-     "price": 61.47,
+     "price": 61.5,
      "daily_ema50": 68.249748,
      "above_daily_ema50": false,
      "regime": "no chop zone",
      "adx4h": 12.6
     }
    ],
-   "last_run": "2026-12-13T11:08:35-07:00",
+   "last_run": "2026-12-13T12:05:33-07:00",
    "history": [
     [
      "2026-12-01T20:53:04-07:00",
@@ -284,7 +284,7 @@
    "watch": [
     {
      "coin": "ETH",
-     "price": 1477.8,
+     "price": 1476.79,
      "daily_ema50": 1810.776082,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -292,7 +292,7 @@
     },
     {
      "coin": "SOL",
-     "price": 57.86,
+     "price": 57.74,
      "daily_ema50": 75.645336,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -300,22 +300,22 @@
     },
     {
      "coin": "XRP",
-     "price": 0.7884,
+     "price": 0.7888,
      "daily_ema50": 0.989064,
      "above_daily_ema50": false,
-     "regime": "trend watch",
+     "regime": null,
      "adx4h": 15.5
     },
     {
      "coin": "HYPE",
-     "price": 61.47,
+     "price": 61.5,
      "daily_ema50": 68.249748,
      "above_daily_ema50": false,
      "regime": "trend watch",
      "adx4h": 12.6
     }
    ],
-   "last_run": "2026-12-13T11:08:34-07:00",
+   "last_run": "2026-12-13T12:05:33-07:00",
    "history": [
     [
      "2026-12-02T07:11:34-07:00",
@@ -386,7 +386,7 @@
    "watch": [
     {
      "coin": "ETH",
-     "price": 1477.8,
+     "price": 1476.79,
      "daily_ema50": 1810.776082,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -394,7 +394,7 @@
     },
     {
      "coin": "SOL",
-     "price": 57.86,
+     "price": 57.74,
      "daily_ema50": 75.645336,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -402,22 +402,22 @@
     },
     {
      "coin": "XRP",
-     "price": 0.7884,
+     "price": 0.7888,
      "daily_ema50": 0.989064,
      "above_daily_ema50": false,
-     "regime": "trend watch",
+     "regime": null,
      "adx4h": 15.5
     },
     {
      "coin": "HYPE",
-     "price": 61.47,
+     "price": 61.5,
      "daily_ema50": 68.249748,
      "above_daily_ema50": false,
      "regime": "trend watch",
      "adx4h": 12.6
     }
    ],
-   "last_run": "2026-12-13T11:08:32-07:00",
+   "last_run": "2026-12-13T12:05:33-07:00",
    "history": [
     [
      "2026-12-02T07:11:35-07:00",
@@ -488,7 +488,7 @@
    "watch": [
     {
      "coin": "ETH",
-     "price": 1477.8,
+     "price": 1476.79,
      "daily_ema50": 1810.776082,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -496,7 +496,7 @@
     },
     {
      "coin": "SOL",
-     "price": 57.86,
+     "price": 57.74,
      "daily_ema50": 75.645336,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -504,22 +504,22 @@
     },
     {
      "coin": "XRP",
-     "price": 0.7884,
+     "price": 0.7888,
      "daily_ema50": 0.989064,
      "above_daily_ema50": false,
-     "regime": "trend watch",
+     "regime": null,
      "adx4h": 15.5
     },
     {
      "coin": "HYPE",
-     "price": 61.47,
+     "price": 61.5,
      "daily_ema50": 68.249748,
      "above_daily_ema50": false,
      "regime": "trend watch",
      "adx4h": 12.6
     }
    ],
-   "last_run": "2026-12-13T11:08:32-07:00",
+   "last_run": "2026-12-13T12:05:33-07:00",
    "history": [
     [
      "2026-12-02T07:11:36-07:00",
