@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-13T23:57:06-07:00",
+ "generated_at": "2026-12-13T23:57:07-07:00",
  "timezone": "America/Phoenix",
  "paper_only": true,
  "summary": {
@@ -105,11 +105,11 @@
      "price": 60.99,
      "daily_ema50": 67.983484,
      "above_daily_ema50": false,
-     "regime": null,
+     "regime": "trend watch",
      "adx4h": 12.9
     }
    ],
-   "last_run": "2026-12-13T23:57:04-07:00",
+   "last_run": "2026-12-13T23:57:07-07:00",
    "history": [
     [
      "2026-12-01T20:53:02-07:00",
@@ -213,7 +213,7 @@
      "adx4h": 12.9
     }
    ],
-   "last_run": "2026-12-13T23:57:04-07:00",
+   "last_run": "2026-12-13T23:57:07-07:00",
    "history": [
     [
      "2026-12-01T20:53:04-07:00",
@@ -311,11 +311,11 @@
      "price": 60.99,
      "daily_ema50": 67.983484,
      "above_daily_ema50": false,
-     "regime": null,
+     "regime": "trend watch",
      "adx4h": 12.9
     }
    ],
-   "last_run": "2026-12-13T23:57:04-07:00",
+   "last_run": "2026-12-13T23:57:07-07:00",
    "history": [
     [
      "2026-12-02T07:11:34-07:00",
