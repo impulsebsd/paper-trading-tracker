@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T13:08:08-07:00",
+ "generated_at": "2026-12-14T14:15:42-07:00",
  "timezone": "America/Phoenix",
  "paper_only": true,
  "summary": {
@@ -78,7 +78,7 @@
    "watch": [
     {
      "coin": "ETH",
-     "price": 1446.29,
+     "price": 1431.15,
      "daily_ema50": 1797.375451,
      "above_daily_ema50": false,
      "regime": null,
@@ -86,7 +86,7 @@
     },
     {
      "coin": "SOL",
-     "price": 57.05,
+     "price": 56.43,
      "daily_ema50": 74.931009,
      "above_daily_ema50": false,
      "regime": null,
@@ -94,7 +94,7 @@
     },
     {
      "coin": "XRP",
-     "price": 0.7673,
+     "price": 0.7599,
      "daily_ema50": 0.981078,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -102,14 +102,14 @@
     },
     {
      "coin": "HYPE",
-     "price": 62.24,
+     "price": 61.62,
      "daily_ema50": 67.983484,
      "above_daily_ema50": false,
      "regime": "trend watch",
      "adx4h": 13.7
     }
    ],
-   "last_run": "2026-12-14T13:01:02-07:00",
+   "last_run": "2026-12-14T14:06:24-07:00",
    "history": [
     [
      "2026-12-01T20:53:02-07:00",
@@ -182,7 +182,7 @@
    "watch": [
     {
      "coin": "ETH",
-     "price": 1446.29,
+     "price": 1431.15,
      "daily_ema50": 1797.375451,
      "above_daily_ema50": false,
      "regime": null,
@@ -190,7 +190,7 @@
     },
     {
      "coin": "SOL",
-     "price": 57.05,
+     "price": 56.43,
      "daily_ema50": 74.931009,
      "above_daily_ema50": false,
      "regime": "no chop zone",
@@ -198,7 +198,7 @@
     },
     {
      "coin": "XRP",
-     "price": 0.7673,
+     "price": 0.7599,
      "daily_ema50": 0.981078,
      "above_daily_ema50": false,
      "regime": "no chop zone",
@@ -206,14 +206,14 @@
     },
     {
      "coin": "HYPE",
-     "price": 62.24,
+     "price": 61.62,
      "daily_ema50": 67.983484,
      "above_daily_ema50": false,
      "regime": "no chop zone",
      "adx4h": 13.7
     }
    ],
-   "last_run": "2026-12-14T13:01:01-07:00",
+   "last_run": "2026-12-14T14:06:24-07:00",
    "history": [
     [
      "2026-12-01T20:53:04-07:00",
@@ -284,7 +284,7 @@
    "watch": [
     {
      "coin": "ETH",
-     "price": 1446.29,
+     "price": 1431.15,
      "daily_ema50": 1797.375451,
      "above_daily_ema50": false,
      "regime": null,
@@ -292,7 +292,7 @@
     },
     {
      "coin": "SOL",
-     "price": 57.05,
+     "price": 56.43,
      "daily_ema50": 74.931009,
      "above_daily_ema50": false,
      "regime": null,
@@ -300,7 +300,7 @@
     },
     {
      "coin": "XRP",
-     "price": 0.7673,
+     "price": 0.7599,
      "daily_ema50": 0.981078,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -308,14 +308,14 @@
     },
     {
      "coin": "HYPE",
-     "price": 62.24,
+     "price": 61.62,
      "daily_ema50": 67.983484,
      "above_daily_ema50": false,
      "regime": "trend watch",
      "adx4h": 13.7
     }
    ],
-   "last_run": "2026-12-14T13:01:01-07:00",
+   "last_run": "2026-12-14T14:06:24-07:00",
    "history": [
     [
      "2026-12-02T07:11:34-07:00",
@@ -386,7 +386,7 @@
    "watch": [
     {
      "coin": "ETH",
-     "price": 1446.29,
+     "price": 1431.15,
      "daily_ema50": 1797.375451,
      "above_daily_ema50": false,
      "regime": null,
@@ -394,7 +394,7 @@
     },
     {
      "coin": "SOL",
-     "price": 57.05,
+     "price": 56.43,
      "daily_ema50": 74.931009,
      "above_daily_ema50": false,
      "regime": null,
@@ -402,7 +402,7 @@
     },
     {
      "coin": "XRP",
-     "price": 0.7673,
+     "price": 0.7599,
      "daily_ema50": 0.981078,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -410,14 +410,14 @@
     },
     {
      "coin": "HYPE",
-     "price": 62.24,
+     "price": 61.62,
      "daily_ema50": 67.983484,
      "above_daily_ema50": false,
      "regime": "trend watch",
      "adx4h": 13.7
     }
    ],
-   "last_run": "2026-12-14T13:01:01-07:00",
+   "last_run": "2026-12-14T14:06:24-07:00",
    "history": [
     [
      "2026-12-02T07:11:35-07:00",
@@ -488,7 +488,7 @@
    "watch": [
     {
      "coin": "ETH",
-     "price": 1446.29,
+     "price": 1431.15,
      "daily_ema50": 1797.375451,
      "above_daily_ema50": false,
      "regime": null,
@@ -496,7 +496,7 @@
     },
     {
      "coin": "SOL",
-     "price": 57.05,
+     "price": 56.43,
      "daily_ema50": 74.931009,
      "above_daily_ema50": false,
      "regime": null,
@@ -504,7 +504,7 @@
     },
     {
      "coin": "XRP",
-     "price": 0.7673,
+     "price": 0.7599,
      "daily_ema50": 0.981078,
      "above_daily_ema50": false,
      "regime": "trend watch",
@@ -512,14 +512,14 @@
     },
     {
      "coin": "HYPE",
-     "price": 62.24,
+     "price": 61.62,
      "daily_ema50": 67.983484,
      "above_daily_ema50": false,
      "regime": "trend watch",
      "adx4h": 13.7
     }
    ],
-   "last_run": "2026-12-14T13:01:01-07:00",
+   "last_run": "2026-12-14T14:06:24-07:00",
    "history": [
     [
      "2026-12-02T07:11:36-07:00",
@@ -1185,14 +1185,14 @@
     "end_date": "2027-06-30",
     "checkpoint": "2027-01-29",
     "retired_on": null,
-    "equity": 24659.63,
-    "pnl": -340.37,
-    "pnl_pct": -1.36,
+    "equity": 24610.46,
+    "pnl": -389.54,
+    "pnl_pct": -1.56,
     "trades": 0,
     "fills": 6,
     "win_rate": null,
     "profit_factor": null,
-    "max_dd_pct": -1.36,
+    "max_dd_pct": -1.56,
     "history": [
      [
       "2026-12-04T09:30:00-07:00",
@@ -1221,6 +1221,10 @@
      [
       "2026-12-11T16:00:00-07:00",
       24659.63
+     ],
+     [
+      "2026-12-14T16:00:00-07:00",
+      24610.46
      ]
     ],
     "closed": [],
@@ -1293,9 +1297,9 @@
       "side": "long",
       "shares": 24.0,
       "entry": 56.4569,
-      "last": 54.29,
-      "value": 1302.96,
-      "pnl": -52.01
+      "last": 53.66,
+      "value": 1287.84,
+      "pnl": -67.13
      },
      {
       "coin": "XLE",
@@ -1303,9 +1307,9 @@
       "side": "long",
       "shares": 22.0,
       "entry": 62.9189,
-      "last": 58.82,
-      "value": 1294.04,
-      "pnl": -90.18
+      "last": 58.28,
+      "value": 1282.16,
+      "pnl": -102.06
      },
      {
       "coin": "XLV",
@@ -1313,9 +1317,9 @@
       "side": "long",
       "shares": 7.0,
       "entry": 185.4156,
-      "last": 179.46,
-      "value": 1256.22,
-      "pnl": -41.69
+      "last": 178.4,
+      "value": 1248.8,
+      "pnl": -49.11
      },
      {
       "coin": "XLY",
@@ -1323,9 +1327,9 @@
       "side": "long",
       "shares": 11.0,
       "entry": 119.976,
-      "last": 115.27,
-      "value": 1267.97,
-      "pnl": -51.77
+      "last": 115.43,
+      "value": 1269.73,
+      "pnl": -50.01
      },
      {
       "coin": "XLP",
@@ -1333,9 +1337,9 @@
       "side": "long",
       "shares": 14.0,
       "entry": 92.6478,
-      "last": 89.28,
-      "value": 1249.92,
-      "pnl": -47.15
+      "last": 89.05,
+      "value": 1246.7,
+      "pnl": -50.37
      },
      {
       "coin": "XLB",
@@ -1343,9 +1347,9 @@
       "side": "long",
       "shares": 26.0,
       "entry": 52.5858,
-      "last": 49.84,
-      "value": 1295.84,
-      "pnl": -71.39
+      "last": 49.1,
+      "value": 1276.6,
+      "pnl": -90.63
      }
     ],
     "universe": [
@@ -1714,8 +1718,8 @@
   "manage_only": true,
   "manage_only_since": "2026-12-04",
   "start_balance": 10000.0,
-  "equity": 8035.65,
-  "pnl": -1964.35,
+  "equity": 7928.7,
+  "pnl": -2071.3,
   "scenarios": [
    {
     "id": "S1_cheap_lowprice",
@@ -1811,19 +1815,6 @@
   "candidates": [],
   "positions": [
    {
-    "ticker": "QXO",
-    "scenario": "Cheap calls, $1-20 stocks",
-    "contract": "long 13C 2027-01-15",
-    "qty": 3.0,
-    "entry_date": "2026-12-02",
-    "entry_debit": 0.65,
-    "max_loss": 196.95,
-    "mark_value": 150.0,
-    "pnl": -46.95,
-    "days_held": 7.0,
-    "mark_date": "2026-12-11"
-   },
-   {
     "ticker": "NCLH",
     "scenario": "Cheap calls, $1-20 stocks",
     "contract": "long 20C 2027-01-15",
@@ -1831,10 +1822,10 @@
     "entry_date": "2026-12-02",
     "entry_debit": 0.87,
     "max_loss": 175.3,
-    "mark_value": 106.0,
-    "pnl": -69.3,
-    "days_held": 7.0,
-    "mark_date": "2026-12-11"
+    "mark_value": 82.0,
+    "pnl": -93.3,
+    "days_held": 8.0,
+    "mark_date": "2026-12-14"
    },
    {
     "ticker": "LAES",
@@ -1844,10 +1835,10 @@
     "entry_date": "2026-12-02",
     "entry_debit": 0.38,
     "max_loss": 193.25,
-    "mark_value": 100.0,
-    "pnl": -93.25,
-    "days_held": 7.0,
-    "mark_date": "2026-12-11"
+    "mark_value": 205.0,
+    "pnl": 11.75,
+    "days_held": 8.0,
+    "mark_date": "2026-12-14"
    },
    {
     "ticker": "NFLX",
@@ -1857,13 +1848,24 @@
     "entry_date": "2026-12-03",
     "entry_debit": 1.55,
     "max_loss": 155.65,
-    "mark_value": 204.0,
-    "pnl": 48.35,
-    "days_held": 6.0,
-    "mark_date": "2026-12-11"
+    "mark_value": 108.0,
+    "pnl": -47.65,
+    "days_held": 7.0,
+    "mark_date": "2026-12-14"
    }
   ],
   "closed": [
+   {
+    "ticker": "QXO",
+    "scenario": "Cheap calls, $1-20 stocks",
+    "contract": "long 13C 2027-01-15",
+    "qty": 3.0,
+    "entry_date": "2026-12-02",
+    "exit_date": "2026-12-14",
+    "pnl": -138.9,
+    "ret_pct": -70.5,
+    "reason": "stop"
+   },
    {
     "ticker": "PTON",
     "scenario": "Cheap calls, $1-20 stocks",
@@ -1978,6 +1980,10 @@
    [
     "2026-12-11T16:00:00-07:00",
     8035.65
+   ],
+   [
+    "2026-12-14T16:00:00-07:00",
+    7928.7
    ]
   ],
   "rules": [
