@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-15T14:03:20-07:00",
+ "generated_at": "2026-12-15T14:18:23-07:00",
  "timezone": "America/Phoenix",
  "paper_only": true,
  "summary": {
@@ -1185,14 +1185,14 @@
     "end_date": "2027-06-30",
     "checkpoint": "2027-01-29",
     "retired_on": null,
-    "equity": 24610.46,
-    "pnl": -389.54,
-    "pnl_pct": -1.56,
+    "equity": 24480.83,
+    "pnl": -519.17,
+    "pnl_pct": -2.08,
     "trades": 0,
     "fills": 6,
     "win_rate": null,
     "profit_factor": null,
-    "max_dd_pct": -1.56,
+    "max_dd_pct": -2.08,
     "history": [
      [
       "2026-12-04T09:30:00-07:00",
@@ -1225,6 +1225,10 @@
      [
       "2026-12-14T16:00:00-07:00",
       24610.46
+     ],
+     [
+      "2026-12-15T16:00:00-07:00",
+      24480.83
      ]
     ],
     "closed": [],
@@ -1297,9 +1301,9 @@
       "side": "long",
       "shares": 24.0,
       "entry": 56.4569,
-      "last": 53.66,
-      "value": 1287.84,
-      "pnl": -67.13
+      "last": 52.81,
+      "value": 1267.44,
+      "pnl": -87.53
      },
      {
       "coin": "XLE",
@@ -1307,9 +1311,9 @@
       "side": "long",
       "shares": 22.0,
       "entry": 62.9189,
-      "last": 58.28,
-      "value": 1282.16,
-      "pnl": -102.06
+      "last": 56.94,
+      "value": 1252.68,
+      "pnl": -131.54
      },
      {
       "coin": "XLV",
@@ -1317,9 +1321,9 @@
       "side": "long",
       "shares": 7.0,
       "entry": 185.4156,
-      "last": 178.4,
-      "value": 1248.8,
-      "pnl": -49.11
+      "last": 175.89,
+      "value": 1231.23,
+      "pnl": -66.68
      },
      {
       "coin": "XLY",
@@ -1327,9 +1331,9 @@
       "side": "long",
       "shares": 11.0,
       "entry": 119.976,
-      "last": 115.43,
-      "value": 1269.73,
-      "pnl": -50.01
+      "last": 113.66,
+      "value": 1250.26,
+      "pnl": -69.48
      },
      {
       "coin": "XLP",
@@ -1337,9 +1341,9 @@
       "side": "long",
       "shares": 14.0,
       "entry": 92.6478,
-      "last": 89.05,
-      "value": 1246.7,
-      "pnl": -50.37
+      "last": 87.9,
+      "value": 1230.6,
+      "pnl": -66.47
      },
      {
       "coin": "XLB",
@@ -1347,9 +1351,9 @@
       "side": "long",
       "shares": 26.0,
       "entry": 52.5858,
-      "last": 49.1,
-      "value": 1276.6,
-      "pnl": -90.63
+      "last": 48.0,
+      "value": 1248.0,
+      "pnl": -119.23
      }
     ],
     "universe": [
@@ -1718,8 +1722,8 @@
   "manage_only": true,
   "manage_only_since": "2026-12-04",
   "start_balance": 10000.0,
-  "equity": 7928.7,
-  "pnl": -2071.3,
+  "equity": 7904.75,
+  "pnl": -2095.25,
   "scenarios": [
    {
     "id": "S1_cheap_lowprice",
@@ -1815,19 +1819,6 @@
   "candidates": [],
   "positions": [
    {
-    "ticker": "NCLH",
-    "scenario": "Cheap calls, $1-20 stocks",
-    "contract": "long 20C 2027-01-15",
-    "qty": 2.0,
-    "entry_date": "2026-12-02",
-    "entry_debit": 0.87,
-    "max_loss": 175.3,
-    "mark_value": 82.0,
-    "pnl": -93.3,
-    "days_held": 8.0,
-    "mark_date": "2026-12-14"
-   },
-   {
     "ticker": "LAES",
     "scenario": "Cheap calls, $1-20 stocks",
     "contract": "long 4C 2027-01-15",
@@ -1835,10 +1826,23 @@
     "entry_date": "2026-12-02",
     "entry_debit": 0.38,
     "max_loss": 193.25,
-    "mark_value": 205.0,
-    "pnl": 11.75,
-    "days_held": 8.0,
-    "mark_date": "2026-12-14"
+    "mark_value": 250.0,
+    "pnl": 56.75,
+    "days_held": 9.0,
+    "mark_date": "2026-12-15"
+   }
+  ],
+  "closed": [
+   {
+    "ticker": "NCLH",
+    "scenario": "Cheap calls, $1-20 stocks",
+    "contract": "long 20C 2027-01-15",
+    "qty": 2.0,
+    "entry_date": "2026-12-02",
+    "exit_date": "2026-12-15",
+    "pnl": -126.6,
+    "ret_pct": -72.2,
+    "reason": "stop"
    },
    {
     "ticker": "NFLX",
@@ -1846,15 +1850,11 @@
     "contract": "long 64C 2027-01-15",
     "qty": 1.0,
     "entry_date": "2026-12-03",
-    "entry_debit": 1.55,
-    "max_loss": 155.65,
-    "mark_value": 108.0,
-    "pnl": -47.65,
-    "days_held": 7.0,
-    "mark_date": "2026-12-14"
-   }
-  ],
-  "closed": [
+    "exit_date": "2026-12-15",
+    "pnl": -83.3,
+    "ret_pct": -53.5,
+    "reason": "stop"
+   },
    {
     "ticker": "QXO",
     "scenario": "Cheap calls, $1-20 stocks",
@@ -1984,6 +1984,10 @@
    [
     "2026-12-14T16:00:00-07:00",
     7928.7
+   ],
+   [
+    "2026-12-15T16:00:00-07:00",
+    7904.75
    ]
   ],
   "rules": [
