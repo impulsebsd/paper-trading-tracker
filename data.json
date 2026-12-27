@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-27T12:10:48-07:00",
+ "generated_at": "2026-12-27T12:57:28-07:00",
  "timezone": "America/Phoenix",
  "paper_only": true,
  "summary": {
@@ -206,14 +206,14 @@
     },
     {
      "coin": "HYPE",
-     "price": 70.27,
+     "price": 70.13,
      "daily_ema50": 67.434546,
      "above_daily_ema50": true,
      "regime": "no chop zone",
      "adx4h": 26.3
     }
    ],
-   "last_run": "2026-12-27T12:10:45-07:00",
+   "last_run": "2026-12-27T12:10:49-07:00",
    "history": [
     [
      "2026-12-01T20:53:04-07:00",
@@ -308,14 +308,14 @@
     },
     {
      "coin": "HYPE",
-     "price": 70.27,
+     "price": 70.13,
      "daily_ema50": 67.434546,
      "above_daily_ema50": true,
      "regime": "trend watch",
      "adx4h": 26.3
     }
    ],
-   "last_run": "2026-12-27T12:10:45-07:00",
+   "last_run": "2026-12-27T12:10:49-07:00",
    "history": [
     [
      "2026-12-02T07:11:34-07:00",
@@ -410,14 +410,14 @@
     },
     {
      "coin": "HYPE",
-     "price": 70.27,
+     "price": 70.13,
      "daily_ema50": 67.434546,
      "above_daily_ema50": true,
      "regime": "trend watch",
      "adx4h": 26.3
     }
    ],
-   "last_run": "2026-12-27T12:10:45-07:00",
+   "last_run": "2026-12-27T12:10:49-07:00",
    "history": [
     [
      "2026-12-02T07:11:35-07:00",
@@ -512,14 +512,14 @@
     },
     {
      "coin": "HYPE",
-     "price": 70.27,
+     "price": 70.13,
      "daily_ema50": 67.434546,
      "above_daily_ema50": true,
      "regime": "trend watch",
      "adx4h": 26.3
     }
    ],
-   "last_run": "2026-12-27T12:10:45-07:00",
+   "last_run": "2026-12-27T12:10:49-07:00",
    "history": [
     [
      "2026-12-02T07:11:36-07:00",
