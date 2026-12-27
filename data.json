@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-26T17:02:47-07:00",
+ "generated_at": "2026-12-26T17:12:51-07:00",
  "timezone": "America/Phoenix",
  "paper_only": true,
  "summary": {
@@ -1028,9 +1028,9 @@
    "watch": [
     {
      "coin": "BTC",
-     "price": 49873.28,
+     "price": 49303.86,
      "daily_ema50": null,
-     "sma200": 68443.54,
+     "sma200": 68381.63,
      "regime": "BTC below 200-day: all cash",
      "above_daily_ema50": false,
      "adx4h": null
@@ -1134,7 +1134,7 @@
    "watch": [
     {
      "coin": "BTC",
-     "price": 49873.28,
+     "price": 49303.86,
      "daily_ema50": null,
      "sma200": null,
      "regime": "BTC below 100-day EMA: no new entries",
